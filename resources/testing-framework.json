@@ -1,0 +1,449 @@
+{
+  "version": "2.0.0",
+  "description": "AI Agent Testing Framework - Comprehensive validation for Claude Code AI Agent optimized layouts",
+  "last_updated": "2025-01-17",
+
+  "test_suites": {
+    "unit_tests": {
+      "layout_validation_tests": [
+        {
+          "test_id": "LAYOUT_001",
+          "test_name": "Title Layout Validation",
+          "description": "Validate title layout structure and required fields",
+          "input": {
+            "layout_type": "title",
+            "content": {
+              "headline": "Marketing Performance Analysis",
+              "subtitle": "Q4 2025 | 5 Channels | 1.2M Impressions",
+              "footer": "Professional Analytics Report"
+            }
+          },
+          "expected_output": {
+            "valid": true,
+            "layout_structure": "correct",
+            "required_fields_present": ["headline", "subtitle", "footer"],
+            "styling_matches_brand": true
+          },
+          "validation_rules": {
+            "mandatory_fields": ["headline", "subtitle"],
+            "brand_colors_used": ["#000000", "#C15F3C"],
+            "font_sizes_valid": [48, 28, 16]
+          }
+        },
+        {
+          "test_id": "LAYOUT_002",
+          "test_name": "Chart Dominant Layout with Data",
+          "description": "Validate chart-dominant layout with proper data binding",
+          "input": {
+            "layout_type": "chart-dominant",
+            "content": {
+              "title": "ROI Performance Analysis",
+              "insight": "Marketing efficiency shows excellent returns with clear optimization opportunities."
+            },
+            "chartData": {
+              "type": "bar",
+              "data": [
+                {"label": "Email", "value": 4.2},
+                {"label": "Social", "value": 3.8},
+                {"label": "Search", "value": 5.1}
+              ]
+            }
+          },
+          "expected_output": {
+            "valid": true,
+            "chart_renders": true,
+            "data_binding_correct": true,
+            "layout_proportions": "optimal"
+          }
+        },
+        {
+          "test_id": "LAYOUT_003",
+          "test_name": "Data Table Layout Constraints",
+          "description": "Validate data table respects row/column limits",
+          "input": {
+            "layout_type": "data-table",
+            "content": {
+              "title": "Channel Performance Matrix",
+              "caption": "Performance metrics across all marketing channels"
+            },
+            "chartData": {
+              "headers": ["Channel", "Impressions", "Conversions", "ROI"],
+              "rows": [
+                ["Email", "150K", "1,125", "4.2x"],
+                ["Social", "300K", "1,800", "3.8x"],
+                ["Search", "200K", "2,100", "5.1x"]
+              ]
+            }
+          },
+          "expected_output": {
+            "valid": true,
+            "row_count_within_limit": true,
+            "column_count_within_limit": true,
+            "table_styling_applied": true
+          }
+        }
+      ],
+
+      "content_population_tests": [
+        {
+          "test_id": "CONTENT_001",
+          "test_name": "Dynamic Content Resolution",
+          "description": "Test template variable resolution in layouts",
+          "input": {
+            "layout_type": "insights-split",
+            "context": {
+              "content": {
+                "title": "Strategic Insights & Actions",
+                "bullets": "Comprehensive channel performance analysis completed\nClear ROI optimization opportunities identified\nStrategic recommendations developed\nActionable next steps prioritized",
+                "chartCaption": "Performance Distribution by Channel"
+              },
+              "analytics": {
+                "summary": {
+                  "best_performing_channel": "Search",
+                  "overall_roas": 4.1
+                }
+              }
+            }
+          },
+          "expected_output": {
+            "template_variables_resolved": true,
+            "content_length_appropriate": true,
+            "dynamic_data_integrated": true
+          }
+        }
+      ],
+
+      "validation_rule_tests": [
+        {
+          "test_id": "VALIDATION_001",
+          "test_name": "Feature Grid Minimum Requirements",
+          "description": "Ensure feature grid meets minimum feature count",
+          "input": {
+            "layout_type": "feature-grid",
+            "content": {
+              "title": "Marketing Automation Features",
+              "feature1_title": "Campaign Management",
+              "feature1_desc": "Comprehensive campaign creation and management tools",
+              "feature2_title": "Analytics Dashboard",
+              "feature2_desc": "Real-time performance metrics and insights"
+            }
+          },
+          "expected_output": {
+            "validation_result": "warning",
+            "message": "Minimum 3 features recommended for optimal grid layout",
+            "suggestion": "Add at least one more feature for better visual balance"
+          }
+        },
+        {
+          "test_id": "VALIDATION_002",
+          "test_name": "Image Gallery URL Validation",
+          "description": "Validate image URLs in gallery layout",
+          "input": {
+            "layout_type": "asset-gallery",
+            "content": {
+              "title": "Creative Asset Gallery",
+              "image1_url": "https://example.com/image1.jpg",
+              "image1_caption": "Top performing banner ad",
+              "image2_url": "invalid-url",
+              "image2_caption": "Underperforming creative"
+            }
+          },
+          "expected_output": {
+            "validation_result": "error",
+            "message": "Invalid image URL detected: invalid-url",
+            "recovery_action": "use_placeholder_with_border"
+          }
+        }
+      ]
+    },
+
+    "integration_tests": {
+      "full_deck_generation": [
+        {
+          "test_id": "INTEGRATION_001",
+          "test_name": "Complete Marketing Deck Generation",
+          "description": "End-to-end test of full deck generation with AI optimization",
+          "input": {
+            "data_file": "cross-channel-metrics.json",
+            "layouts": [
+              {"type": "title", "title": "Q4 Marketing Performance"},
+              {"type": "chart-dominant", "chart": "roiBar", "title": "ROI Analysis"},
+              {"type": "insights-split", "chart": "sharePie", "title": "Channel Insights"},
+              {"type": "data-table", "title": "Performance Matrix"},
+              {"type": "summary-text", "title": "Key Takeaways"}
+            ],
+            "format": "pptx",
+            "theme": "bold-minimalist"
+          },
+          "expected_output": {
+            "deck_generated": true,
+            "slide_count_correct": 5,
+            "all_layouts_rendered": true,
+            "charts_functional": true,
+            "brand_consistency_maintained": true,
+            "file_size_reasonable": true
+          },
+          "performance_expectations": {
+            "generation_time_seconds": "< 10",
+            "memory_usage_mb": "< 150",
+            "validation_errors": 0
+          }
+        },
+        {
+          "test_id": "INTEGRATION_002",
+          "test_name": "AI Agent Layout Selection",
+          "description": "Test automatic layout selection algorithm",
+          "input": {
+            "data_file": "healthcare-solution-data.json",
+            "auto_layout_selection": true,
+            "content_hints": {
+              "has_creative_assets": true,
+              "has_process_steps": true,
+              "has_testimonials": true,
+              "has_feature_list": true
+            }
+          },
+          "expected_output": {
+            "layouts_selected": [
+              "title",
+              "feature-grid",
+              "workflow-process",
+              "testimonial-quote",
+              "asset-gallery",
+              "action-cta"
+            ],
+            "selection_algorithm_used": true,
+            "content_type_detection_accurate": true,
+            "position_logic_applied": true
+          }
+        }
+      ],
+
+      "error_recovery_tests": [
+        {
+          "test_id": "ERROR_001",
+          "test_name": "Image Loading Failure Recovery",
+          "description": "Test recovery when image URLs fail to load",
+          "input": {
+            "layout_type": "asset-gallery",
+            "content": {
+              "title": "Creative Gallery",
+              "image1_url": "https://nonexistent-domain.com/image1.jpg",
+              "image1_caption": "Failed to load image",
+              "image2_url": "https://example.com/image2.jpg",
+              "image2_caption": "Working image"
+            }
+          },
+          "expected_output": {
+            "error_detected": true,
+            "recovery_mechanism_activated": true,
+            "placeholder_used": true,
+            "partial_success": true,
+            "user_notified": true
+          }
+        },
+        {
+          "test_id": "ERROR_002",
+          "test_name": "Data Overflow Handling",
+          "description": "Test handling of excessive data in table layout",
+          "input": {
+            "layout_type": "data-table",
+            "chartData": {
+              "headers": ["Channel", "Week1", "Week2", "Week3", "Week4", "Week5"],
+              "rows": [
+                ["Email", "10K", "12K", "15K", "18K", "20K"],
+                ["Social", "25K", "28K", "32K", "35K", "38K"],
+                ["Search", "8K", "9K", "11K", "13K", "15K"],
+                ["Content", "5K", "6K", "7K", "8K", "9K"],
+                ["Display", "12K", "14K", "16K", "18K", "20K"],
+                ["Video", "15K", "18K", "22K", "25K", "28K"],
+                ["Mobile", "20K", "23K", "26K", "29K", "32K"],
+                ["PPC", "30K", "35K", "40K", "45K", "50K"],
+                ["Affiliate", "8K", "9K", "10K", "11K", "12K"]
+              ]
+            }
+          },
+          "expected_output": {
+            "overflow_detected": true,
+            "scrollable_variant_applied": true,
+            "data_preserved": true,
+            "usability_maintained": true
+          }
+        }
+      ]
+    },
+
+    "performance_tests": {
+      "speed_tests": [
+        {
+          "test_id": "PERF_001",
+          "test_name": "Layout Selection Speed",
+          "description": "Measure template selection algorithm performance",
+          "input": {
+            "data_complexity": "high",
+            "content_types": ["visual", "comparison", "process", "testimonial"],
+            "slide_count": 8
+          },
+          "expected_output": {
+            "selection_time_ms": "< 500",
+            "memory_usage_mb": "< 50",
+            "cpu_usage_percent": "< 20"
+          },
+          "benchmark_standards": {
+            "target_response_time": 200,
+            "acceptable_response_time": 1000
+          }
+        }
+      ],
+
+      "resource_usage_tests": [
+        {
+          "test_id": "RESOURCE_001",
+          "test_name": "Memory Usage During Generation",
+          "description": "Monitor memory consumption during deck generation",
+          "input": {
+            "data_size": "large",
+            "image_count": 12,
+            "chart_count": 8,
+            "slide_count": 15
+          },
+          "expected_output": {
+            "peak_memory_mb": "< 200",
+            "memory_leaks": false,
+            "garbage_collection_efficient": true
+          }
+        }
+      ]
+    }
+  },
+
+  "test_execution_config": {
+    "parallel_execution": true,
+    "max_concurrent_tests": 5,
+    "timeout_seconds": 30,
+    "retry_failed_tests": true,
+    "max_retries": 3,
+    "cleanup_after_execution": true
+  },
+
+  "reporting_config": {
+    "generate_html_report": true,
+    "generate_json_summary": true,
+    "include_performance_metrics": true,
+    "track_test_history": true,
+    "alert_on_regression": true,
+    "success_criteria": {
+      "unit_tests_pass_rate": "> 95%",
+      "integration_tests_pass_rate": "> 90%",
+      "performance_tests_within_limits": "> 98%"
+    }
+  },
+
+  "mock_data": {
+    "sample_campaign_data": {
+      "campaign": "Q4 Marketing Performance",
+      "period": "2025-Q4",
+      "channels": [
+        {
+          "name": "Email Marketing",
+          "impressions": 150000,
+          "clicks": 7500,
+          "conversions": 1125,
+          "spend": 5000,
+          "revenue": 45000
+        },
+        {
+          "name": "Social Media",
+          "impressions": 300000,
+          "clicks": 12000,
+          "conversions": 1800,
+          "spend": 8000,
+          "revenue": 72000
+        },
+        {
+          "name": "Search Engine",
+          "impressions": 200000,
+          "clicks": 10000,
+          "conversions": 2100,
+          "spend": 15000,
+          "revenue": 105000
+        }
+      ]
+    },
+
+    "sample_creative_data": {
+      "campaign": "Creative Performance Analysis",
+      "creative_assets": [
+        {
+          "id": "creative_001",
+          "image_url": "https://example.com/creative1.jpg",
+          "performance_score": 8.5,
+          "caption": "High-performing banner ad"
+        },
+        {
+          "id": "creative_002",
+          "image_url": "https://example.com/creative2.jpg",
+          "performance_score": 6.2,
+          "caption": "Average performance creative"
+        }
+      ],
+      "process_steps": [
+        {
+          "step_number": 1,
+          "title": "Audience Analysis",
+          "description": "Deep analysis of target audience behavior and preferences"
+        },
+        {
+          "step_number": 2,
+          "title": "Creative Development",
+          "description": "Design and development of compelling creative assets"
+        },
+        {
+          "step_number": 3,
+          "title": "Performance Testing",
+          "description": "A/B testing and optimization of creative variations"
+        }
+      ]
+    }
+  },
+
+  "expected_results_repository": {
+    "layout_outputs": {
+      "title_slide": {
+        "elements_count": 3,
+        "has_logo_placeholder": false,
+        "color_scheme": "claude-professional",
+        "text_alignment": "center"
+      },
+      "chart_dominant_slide": {
+        "chart_present": true,
+        "insight_text_present": true,
+        "layout_ratio": "70-30",
+        "chart_interactive": true
+      },
+      "data_table_slide": {
+        "table_rendered": true,
+        "headers_styled": true,
+        "rows_alternating_colors": true,
+        "caption_present": true
+      }
+    },
+
+    "deck_outputs": {
+      "complete_pptx": {
+        "file_generated": true,
+        "slides_count_correct": true,
+        "charts_rendered": true,
+        "brand_consistent": true,
+        "navigation_functional": true
+      },
+      "complete_pdf": {
+        "file_generated": true,
+        "formatting_preserved": true,
+        "charts_visible": true,
+        "text_readable": true,
+        "print_quality": true
+      }
+    }
+  }
+}

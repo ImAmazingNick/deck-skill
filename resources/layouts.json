@@ -1,0 +1,1682 @@
+{
+  "title": {
+    "template": "title.hbs",
+    "pptxOpts": {
+      "bgColor": "{{brand.primaryColor}}",
+      "elements": [
+        {
+          "type": "text",
+          "x": 1.0,
+          "y": 1.8,
+          "w": 8.0,
+          "h": 1.2,
+          "fontSize": 48,
+          "bold": true,
+          "align": "center",
+          "valign": "middle",
+          "color": "#FFFFFF",
+          "content": "{{content.headline}}",
+          "lineSpacing": 1.1
+        },
+        {
+          "type": "text",
+          "x": 1.5,
+          "y": 3.2,
+          "w": 7.0,
+          "h": 0.6,
+          "fontSize": 28,
+          "align": "center",
+          "valign": "middle",
+          "color": "#FFFFFF",
+          "content": "{{content.subtitle}}",
+          "lineSpacing": 1.2
+        },
+        {
+          "type": "text",
+          "x": 1.0,
+          "y": 4.2,
+          "w": 8.0,
+          "h": 0.4,
+          "fontSize": 16,
+          "align": "center",
+          "valign": "middle",
+          "color": "#FFFFFF",
+          "content": "{{content.footer}}",
+          "lineSpacing": 1.1
+        }
+      ]
+    },
+    "description": "Professional hero slide with proper spacing and typography hierarchy."
+  },
+  "chart-dominant": {
+    "template": "chart-dominant.hbs",
+    "pptxOpts": {
+      "bgColor": "{{brand.backgroundColor}}",
+      "elements": [
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 0.4,
+          "w": 8.4,
+          "h": 0.7,
+          "fontSize": 32,
+          "bold": true,
+          "color": "{{brand.primaryColor}}",
+          "content": "{{content.title}}",
+          "lineSpacing": 1.1
+        },
+        {
+          "type": "chart",
+          "x": 0.8,
+          "y": 1.3,
+          "w": 8.4,
+          "h": 3.8,
+          "chartType": "{{chartType}}",
+          "chartColors": "{{brand.chartColors}}",
+          "data": "{{chartData}}",
+          "showLegend": true,
+          "title": "{{content.title}}"
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 5.5,
+          "w": 8.4,
+          "h": 0.4,
+          "fontSize": 14,
+          "color": "{{brand.secondaryColor}}",
+          "content": "{{content.insight}}",
+          "lineSpacing": 1.2,
+          "align": "center"
+        }
+      ]
+    },
+    "description": "Professional data visualization slide with optimal chart sizing and clear insights."
+  },
+  "insights-split": {
+    "template": "insights-split.hbs",
+    "pptxOpts": {
+      "bgColor": "{{brand.backgroundColor}}",
+      "elements": [
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 0.4,
+          "w": 8.4,
+          "h": 0.7,
+          "fontSize": 32,
+          "bold": true,
+          "color": "{{brand.primaryColor}}",
+          "content": "{{content.title}}",
+          "lineSpacing": 1.1
+        },
+        {
+          "type": "text-bullets",
+          "x": 0.8,
+          "y": 1.3,
+          "w": 3.8,
+          "h": 4.0,
+          "fontSize": 18,
+          "color": "{{brand.textColor}}",
+          "content": "{{content.bullets}}",
+          "lineSpacing": 1.5,
+          "valign": "top"
+        },
+        {
+          "type": "chart",
+          "x": 4.9,
+          "y": 1.3,
+          "w": 4.3,
+          "h": 3.2,
+          "chartType": "{{chartType}}",
+          "chartColors": "{{brand.chartColors}}",
+          "data": "{{chartData}}",
+          "showLegend": true
+        },
+        {
+          "type": "text",
+          "x": 4.9,
+          "y": 4.7,
+          "w": 4.3,
+          "h": 0.5,
+          "fontSize": 12,
+          "color": "{{brand.secondaryColor}}",
+          "content": "{{content.chartCaption}}",
+          "lineSpacing": 1.1,
+          "align": "center"
+        }
+      ]
+    },
+    "description": "Professional balanced layout with optimal text-chart proportions and clear hierarchy."
+  },
+  "summary-text": {
+    "template": "summary-text.hbs",
+    "pptxOpts": {
+      "bgColor": "{{brand.backgroundColor}}",
+      "elements": [
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 0.4,
+          "w": 8.4,
+          "h": 0.7,
+          "fontSize": 32,
+          "bold": true,
+          "color": "{{brand.primaryColor}}",
+          "content": "{{content.title}}",
+          "lineSpacing": 1.1
+        },
+        {
+          "type": "text",
+          "x": 1.2,
+          "y": 1.4,
+          "w": 7.6,
+          "h": 4.2,
+          "fontSize": 20,
+          "color": "{{brand.textColor}}",
+          "content": "{{content.body}}",
+          "lineSpacing": 1.5,
+          "align": "left",
+          "valign": "top"
+        }
+      ]
+    },
+    "description": "Professional narrative slide with optimal readability and clear text hierarchy."
+  },
+  "funnel-radar": {
+    "template": "funnel-radar.hbs",
+    "pptxOpts": {
+      "bgColor": "{{brand.backgroundColor}}",
+      "elements": [
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 0.4,
+          "w": 8.4,
+          "h": 0.7,
+          "fontSize": 32,
+          "bold": true,
+          "color": "{{brand.primaryColor}}",
+          "content": "{{content.title}}",
+          "lineSpacing": 1.1
+        },
+        {
+          "type": "chart",
+          "x": 2.2,
+          "y": 1.3,
+          "w": 5.6,
+          "h": 3.8,
+          "chartType": "radar",
+          "chartColors": "{{brand.chartColors}}",
+          "data": "{{chartData}}",
+          "showLegend": true
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 5.4,
+          "w": 4.0,
+          "h": 0.5,
+          "fontSize": 14,
+          "color": "{{brand.secondaryColor}}",
+          "content": "{{content.annotation}}",
+          "lineSpacing": 1.2
+        },
+        {
+          "type": "text",
+          "x": 5.2,
+          "y": 5.4,
+          "w": 4.0,
+          "h": 0.5,
+          "fontSize": 14,
+          "color": "{{brand.secondaryColor}}",
+          "content": "{{content.flow}}",
+          "lineSpacing": 1.2
+        }
+      ]
+    },
+    "description": "Professional radar chart layout with centered visualization and balanced annotations."
+  },
+  "combo-bar-line": {
+    "template": "combo-bar-line.hbs",
+    "pptxOpts": {
+      "bgColor": "{{brand.backgroundColor}}",
+      "elements": [
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 0.4,
+          "w": 8.4,
+          "h": 0.7,
+          "fontSize": 32,
+          "bold": true,
+          "color": "{{brand.primaryColor}}",
+          "content": "{{content.title}}",
+          "lineSpacing": 1.1
+        },
+        {
+          "type": "chart",
+          "x": 0.8,
+          "y": 1.3,
+          "w": 8.4,
+          "h": 3.8,
+          "chartType": "combo",
+          "chartColors": "{{brand.chartColors}}",
+          "data": "{{chartData}}",
+          "comboTypes": ["bar", "line"],
+          "showLegend": true
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 5.4,
+          "w": 8.4,
+          "h": 0.5,
+          "fontSize": 14,
+          "color": "{{brand.secondaryColor}}",
+          "content": "{{content.insight}}",
+          "lineSpacing": 1.2,
+          "align": "center"
+        }
+      ]
+    },
+    "description": "Professional dual-axis combo chart with optimal sizing and clear data relationships."
+  },
+  "timeline-horizontal": {
+    "template": "timeline-horizontal.hbs",
+    "pptxOpts": {
+      "bgColor": "{{brand.backgroundColor}}",
+      "elements": [
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 0.4,
+          "w": 8.4,
+          "h": 0.7,
+          "fontSize": 32,
+          "bold": true,
+          "color": "{{brand.primaryColor}}",
+          "content": "{{content.title}}",
+          "lineSpacing": 1.1
+        },
+        {
+          "type": "chart",
+          "x": 0.8,
+          "y": 1.3,
+          "w": 8.4,
+          "h": 3.0,
+          "chartType": "line",
+          "chartColors": "{{brand.chartColors}}",
+          "data": "{{chartData}}",
+          "showLegend": true
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 4.6,
+          "w": 8.4,
+          "h": 0.6,
+          "fontSize": 16,
+          "color": "{{brand.secondaryColor}}",
+          "content": "{{content.timeline}}",
+          "lineSpacing": 1.2,
+          "align": "center",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 5.4,
+          "w": 8.4,
+          "h": 0.5,
+          "fontSize": 14,
+          "color": "{{brand.textColor}}",
+          "content": "{{content.insight}}",
+          "lineSpacing": 1.2,
+          "align": "center"
+        }
+      ]
+    },
+    "description": "Professional timeline visualization with clear trend display and contextual insights."
+  },
+  "brand-showcase": {
+    "template": "brand-showcase.hbs",
+    "pptxOpts": {
+      "bgColor": "#F4F3EE",
+      "elements": [
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 0.4,
+          "w": 8.4,
+          "h": 0.7,
+          "fontSize": 32,
+          "bold": true,
+          "color": "#000000",
+          "content": "{{content.title}}",
+          "lineSpacing": 1.1
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 1.3,
+          "w": 2.5,
+          "h": 0.4,
+          "fontSize": 18,
+          "bold": true,
+          "color": "#C15F3C",
+          "content": "Primary Colors",
+          "lineSpacing": 1.1
+        },
+        {
+          "type": "text",
+          "x": 3.5,
+          "y": 1.3,
+          "w": 2.5,
+          "h": 0.4,
+          "fontSize": 18,
+          "bold": true,
+          "color": "#C15F3C",
+          "content": "Typography System",
+          "lineSpacing": 1.1
+        },
+        {
+          "type": "text",
+          "x": 6.2,
+          "y": 1.3,
+          "w": 2.8,
+          "h": 0.4,
+          "fontSize": 18,
+          "bold": true,
+          "color": "#C15F3C",
+          "content": "Visual Principles",
+          "lineSpacing": 1.1
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 1.8,
+          "w": 2.5,
+          "h": 3.2,
+          "fontSize": 14,
+          "color": "#000000",
+          "content": "{{content.colors}}",
+          "lineSpacing": 1.4,
+          "valign": "top"
+        },
+        {
+          "type": "text",
+          "x": 3.5,
+          "y": 1.8,
+          "w": 2.5,
+          "h": 3.2,
+          "fontSize": 14,
+          "color": "#000000",
+          "content": "{{content.typography}}",
+          "lineSpacing": 1.4,
+          "valign": "top"
+        },
+        {
+          "type": "text",
+          "x": 6.2,
+          "y": 1.8,
+          "w": 2.8,
+          "h": 3.2,
+          "fontSize": 14,
+          "color": "#000000",
+          "content": "{{content.principles}}",
+          "lineSpacing": 1.4,
+          "valign": "top"
+        }
+      ]
+    },
+    "description": "Claude-branded showcase layout following minimalist design principles with warm rust-orange accents.",
+    "validation_rules": {
+      "required_content": ["title", "colors", "typography", "principles"],
+      "max_elements": 7,
+      "color_scheme": "claude-warm"
+    }
+  },
+  "data-table": {
+    "template": "data-table.hbs",
+    "pptxOpts": {
+      "bgColor": "#F4F3EE",
+      "elements": [
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 0.4,
+          "w": 8.4,
+          "h": 0.7,
+          "fontSize": 32,
+          "bold": true,
+          "color": "#C15F3C",
+          "content": "{{content.title}}",
+          "lineSpacing": 1.1
+        },
+        {
+          "type": "chart",
+          "x": 0.8,
+          "y": 1.3,
+          "w": 8.4,
+          "h": 4.0,
+          "chartType": "table",
+          "chartColors": "{{brand.chartColors}}",
+          "data": "{{chartData}}",
+          "tableStyle": {
+            "headerBgColor": "#C15F3C",
+            "headerColor": "#FFFFFF",
+            "rowColor1": "#FFFFFF",
+            "rowColor2": "#F8F7F5",
+            "borderColor": "#B1ADA1"
+          },
+          "showLegend": false
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 5.5,
+          "w": 8.4,
+          "h": 0.4,
+          "fontSize": 14,
+          "color": "#7A7670",
+          "content": "{{content.caption}}",
+          "lineSpacing": 1.2,
+          "align": "center"
+        }
+      ]
+    },
+    "description": "Professional data table with Claude Code AI Agent styling - rust-orange headers, clean typography, optimal readability.",
+    "validation_rules": {
+      "max_rows": 8,
+      "max_columns": 5,
+      "required_data": true,
+      "color_scheme": "claude-professional"
+    },
+    "error_recovery": {
+      "too_many_rows": "switch_to_scrollable",
+      "missing_data": "use_placeholder_table"
+    }
+  },
+  "feature-grid": {
+    "template": "feature-grid.hbs",
+    "pptxOpts": {
+      "bgColor": "#F4F3EE",
+      "elements": [
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 0.4,
+          "w": 8.4,
+          "h": 0.7,
+          "fontSize": 32,
+          "bold": true,
+          "color": "#000000",
+          "content": "{{content.title}}",
+          "lineSpacing": 1.1
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 1.3,
+          "w": 2.5,
+          "h": 1.2,
+          "fontSize": 24,
+          "bold": true,
+          "color": "#C15F3C",
+          "content": "{{content.feature1_title}}",
+          "lineSpacing": 1.1,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 2.6,
+          "w": 2.5,
+          "h": 1.0,
+          "fontSize": 16,
+          "color": "#000000",
+          "content": "{{content.feature1_desc}}",
+          "lineSpacing": 1.3,
+          "align": "center",
+          "valign": "top"
+        },
+        {
+          "type": "text",
+          "x": 3.5,
+          "y": 1.3,
+          "w": 2.5,
+          "h": 1.2,
+          "fontSize": 24,
+          "bold": true,
+          "color": "#C15F3C",
+          "content": "{{content.feature2_title}}",
+          "lineSpacing": 1.1,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 3.5,
+          "y": 2.6,
+          "w": 2.5,
+          "h": 1.0,
+          "fontSize": 16,
+          "color": "#000000",
+          "content": "{{content.feature2_desc}}",
+          "lineSpacing": 1.3,
+          "align": "center",
+          "valign": "top"
+        },
+        {
+          "type": "text",
+          "x": 6.2,
+          "y": 1.3,
+          "w": 2.5,
+          "h": 1.2,
+          "fontSize": 24,
+          "bold": true,
+          "color": "#C15F3C",
+          "content": "{{content.feature3_title}}",
+          "lineSpacing": 1.1,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 6.2,
+          "y": 2.6,
+          "w": 2.5,
+          "h": 1.0,
+          "fontSize": 16,
+          "color": "#000000",
+          "content": "{{content.feature3_desc}}",
+          "lineSpacing": 1.3,
+          "align": "center",
+          "valign": "top"
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 4.0,
+          "w": 2.5,
+          "h": 1.2,
+          "fontSize": 24,
+          "bold": true,
+          "color": "#C15F3C",
+          "content": "{{content.feature4_title}}",
+          "lineSpacing": 1.1,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 5.3,
+          "w": 2.5,
+          "h": 1.0,
+          "fontSize": 16,
+          "color": "#000000",
+          "content": "{{content.feature4_desc}}",
+          "lineSpacing": 1.3,
+          "align": "center",
+          "valign": "top"
+        },
+        {
+          "type": "text",
+          "x": 3.5,
+          "y": 4.0,
+          "w": 2.5,
+          "h": 1.2,
+          "fontSize": 24,
+          "bold": true,
+          "color": "#C15F3C",
+          "content": "{{content.feature5_title}}",
+          "lineSpacing": 1.1,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 3.5,
+          "y": 5.3,
+          "w": 2.5,
+          "h": 1.0,
+          "fontSize": 16,
+          "color": "#000000",
+          "content": "{{content.feature5_desc}}",
+          "lineSpacing": 1.3,
+          "align": "center",
+          "valign": "top"
+        },
+        {
+          "type": "text",
+          "x": 6.2,
+          "y": 4.0,
+          "w": 2.5,
+          "h": 1.2,
+          "fontSize": 24,
+          "bold": true,
+          "color": "#C15F3C",
+          "content": "{{content.feature6_title}}",
+          "lineSpacing": 1.1,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 6.2,
+          "y": 5.3,
+          "w": 2.5,
+          "h": 1.0,
+          "fontSize": 16,
+          "color": "#000000",
+          "content": "{{content.feature6_desc}}",
+          "lineSpacing": 1.3,
+          "align": "center",
+          "valign": "top"
+        }
+      ]
+    },
+    "description": "Professional 3x2 feature grid with Claude Code AI Agent styling - clean cards, rust-orange headers, optimal spacing.",
+    "validation_rules": {
+      "min_features": 3,
+      "max_features": 6,
+      "required_content": ["title", "feature1_title", "feature1_desc"],
+      "grid_layout": "3x2"
+    }
+  },
+  "testimonial-quote": {
+    "template": "testimonial-quote.hbs",
+    "pptxOpts": {
+      "bgColor": "#F4F3EE",
+      "elements": [
+        {
+          "type": "text",
+          "x": 1.0,
+          "y": 0.8,
+          "w": 8.0,
+          "h": 1.0,
+          "fontSize": 28,
+          "bold": true,
+          "color": "#C15F3C",
+          "content": "\"{{content.quote}}\"",
+          "lineSpacing": 1.3,
+          "align": "center",
+          "valign": "middle"
+        },
+        {
+          "type": "text",
+          "x": 1.0,
+          "y": 2.2,
+          "w": 8.0,
+          "h": 0.6,
+          "fontSize": 16,
+          "color": "#7A7670",
+          "content": "{{content.attribution}}",
+          "lineSpacing": 1.2,
+          "align": "center",
+          "valign": "middle"
+        },
+        {
+          "type": "text",
+          "x": 1.0,
+          "y": 3.2,
+          "w": 8.0,
+          "h": 1.2,
+          "fontSize": 20,
+          "color": "#000000",
+          "content": "{{content.context}}",
+          "lineSpacing": 1.4,
+          "align": "center",
+          "valign": "top"
+        }
+      ]
+    },
+    "description": "Elegant testimonial quote layout following Claude Code AI Agent design principles - centered typography, warm accents.",
+    "validation_rules": {
+      "required_content": ["quote", "attribution"],
+      "max_quote_length": 150,
+      "quote_style": "centered_large"
+    }
+  },
+  "workflow-process": {
+    "template": "workflow-process.hbs",
+    "pptxOpts": {
+      "bgColor": "#F4F3EE",
+      "elements": [
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 0.4,
+          "w": 8.4,
+          "h": 0.7,
+          "fontSize": 32,
+          "bold": true,
+          "color": "#000000",
+          "content": "{{content.title}}",
+          "lineSpacing": 1.1
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 1.3,
+          "w": 1.5,
+          "h": 0.8,
+          "fontSize": 18,
+          "bold": true,
+          "color": "#C15F3C",
+          "content": "1. {{content.step1_title}}",
+          "lineSpacing": 1.2,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 2.2,
+          "w": 1.5,
+          "h": 1.0,
+          "fontSize": 14,
+          "color": "#000000",
+          "content": "{{content.step1_desc}}",
+          "lineSpacing": 1.3,
+          "align": "center",
+          "valign": "top"
+        },
+        {
+          "type": "text",
+          "x": 2.5,
+          "y": 1.3,
+          "w": 1.5,
+          "h": 0.8,
+          "fontSize": 18,
+          "bold": true,
+          "color": "#C15F3C",
+          "content": "2. {{content.step2_title}}",
+          "lineSpacing": 1.2,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 2.5,
+          "y": 2.2,
+          "w": 1.5,
+          "h": 1.0,
+          "fontSize": 14,
+          "color": "#000000",
+          "content": "{{content.step2_desc}}",
+          "lineSpacing": 1.3,
+          "align": "center",
+          "valign": "top"
+        },
+        {
+          "type": "text",
+          "x": 4.2,
+          "y": 1.3,
+          "w": 1.5,
+          "h": 0.8,
+          "fontSize": 18,
+          "bold": true,
+          "color": "#C15F3C",
+          "content": "3. {{content.step3_title}}",
+          "lineSpacing": 1.2,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 4.2,
+          "y": 2.2,
+          "w": 1.5,
+          "h": 1.0,
+          "fontSize": 14,
+          "color": "#000000",
+          "content": "{{content.step3_desc}}",
+          "lineSpacing": 1.3,
+          "align": "center",
+          "valign": "top"
+        },
+        {
+          "type": "text",
+          "x": 5.9,
+          "y": 1.3,
+          "w": 1.5,
+          "h": 0.8,
+          "fontSize": 18,
+          "bold": true,
+          "color": "#C15F3C",
+          "content": "4. {{content.step4_title}}",
+          "lineSpacing": 1.2,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 5.9,
+          "y": 2.2,
+          "w": 1.5,
+          "h": 1.0,
+          "fontSize": 14,
+          "color": "#000000",
+          "content": "{{content.step4_desc}}",
+          "lineSpacing": 1.3,
+          "align": "center",
+          "valign": "top"
+        },
+        {
+          "type": "text",
+          "x": 7.6,
+          "y": 1.3,
+          "w": 1.5,
+          "h": 0.8,
+          "fontSize": 18,
+          "bold": true,
+          "color": "#C15F3C",
+          "content": "5. {{content.step5_title}}",
+          "lineSpacing": 1.2,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 7.6,
+          "y": 2.2,
+          "w": 1.5,
+          "h": 1.0,
+          "fontSize": 14,
+          "color": "#000000",
+          "content": "{{content.step5_desc}}",
+          "lineSpacing": 1.3,
+          "align": "center",
+          "valign": "top"
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 3.5,
+          "w": 8.4,
+          "h": 1.0,
+          "fontSize": 18,
+          "bold": true,
+          "color": "#000000",
+          "content": "{{content.outcome}}",
+          "lineSpacing": 1.3,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 4.8,
+          "w": 8.4,
+          "h": 0.5,
+          "fontSize": 14,
+          "color": "#7A7670",
+          "content": "{{content.insight}}",
+          "lineSpacing": 1.2,
+          "align": "center"
+        }
+      ]
+    },
+    "description": "Professional 5-step workflow process layout with Claude Code AI Agent styling - numbered steps, clear flow, outcome focus.",
+    "validation_rules": {
+      "min_steps": 3,
+      "max_steps": 5,
+      "required_content": ["title", "outcome"],
+      "flow_direction": "left_to_right"
+    }
+  },
+  "action-cta": {
+    "template": "action-cta.hbs",
+    "pptxOpts": {
+      "bgColor": "#F4F3EE",
+      "elements": [
+        {
+          "type": "text",
+          "x": 1.0,
+          "y": 1.0,
+          "w": 8.0,
+          "h": 1.0,
+          "fontSize": 48,
+          "bold": true,
+          "color": "#000000",
+          "content": "{{content.title}}",
+          "lineSpacing": 1.1,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 1.5,
+          "y": 2.5,
+          "w": 7.0,
+          "h": 0.8,
+          "fontSize": 24,
+          "color": "#000000",
+          "content": "{{content.subtitle}}",
+          "lineSpacing": 1.3,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 3.0,
+          "y": 3.8,
+          "w": 4.0,
+          "h": 0.8,
+          "fontSize": 20,
+          "bold": true,
+          "color": "#FFFFFF",
+          "content": "{{content.cta_text}}",
+          "lineSpacing": 1.2,
+          "align": "center",
+          "valign": "middle",
+          "bgColor": "#C15F3C",
+          "borderRadius": 0.1
+        },
+        {
+          "type": "text",
+          "x": 1.0,
+          "y": 5.0,
+          "w": 8.0,
+          "h": 0.6,
+          "fontSize": 16,
+          "color": "#7A7670",
+          "content": "{{content.supporting_text}}",
+          "lineSpacing": 1.3,
+          "align": "center"
+        }
+      ]
+    },
+    "description": "Professional call-to-action layout with Claude Code AI Agent branding - prominent CTA button, clear hierarchy, warm accents.",
+    "validation_rules": {
+      "required_content": ["title", "cta_text"],
+      "cta_style": "button_rust_orange",
+      "max_title_length": 50
+    }
+  },
+  "asset-gallery": {
+    "template": "asset-gallery.hbs",
+    "pptxOpts": {
+      "bgColor": "#000000",
+      "elements": [
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 0.4,
+          "w": 8.4,
+          "h": 0.7,
+          "fontSize": 32,
+          "bold": true,
+          "color": "#FFFFFF",
+          "content": "{{content.title}}",
+          "lineSpacing": 1.1
+        },
+        {
+          "type": "image",
+          "x": 0.8,
+          "y": 1.3,
+          "w": 2.5,
+          "h": 1.8,
+          "url": "{{content.image1_url}}",
+          "borderColor": "#C15F3C",
+          "borderWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 3.2,
+          "w": 2.5,
+          "h": 0.4,
+          "fontSize": 12,
+          "color": "#FFFFFF",
+          "content": "{{content.image1_caption}}",
+          "lineSpacing": 1.1,
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "x": 3.5,
+          "y": 1.3,
+          "w": 2.5,
+          "h": 1.8,
+          "url": "{{content.image2_url}}",
+          "borderColor": "#C15F3C",
+          "borderWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 3.5,
+          "y": 3.2,
+          "w": 2.5,
+          "h": 0.4,
+          "fontSize": 12,
+          "color": "#FFFFFF",
+          "content": "{{content.image2_caption}}",
+          "lineSpacing": 1.1,
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "x": 6.2,
+          "y": 1.3,
+          "w": 2.5,
+          "h": 1.8,
+          "url": "{{content.image3_url}}",
+          "borderColor": "#C15F3C",
+          "borderWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 6.2,
+          "y": 3.2,
+          "w": 2.5,
+          "h": 0.4,
+          "fontSize": 12,
+          "color": "#FFFFFF",
+          "content": "{{content.image3_caption}}",
+          "lineSpacing": 1.1,
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "x": 0.8,
+          "y": 4.0,
+          "w": 2.5,
+          "h": 1.8,
+          "url": "{{content.image4_url}}",
+          "borderColor": "#C15F3C",
+          "borderWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 5.9,
+          "w": 2.5,
+          "h": 0.4,
+          "fontSize": 12,
+          "color": "#FFFFFF",
+          "content": "{{content.image4_caption}}",
+          "lineSpacing": 1.1,
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "x": 3.5,
+          "y": 4.0,
+          "w": 2.5,
+          "h": 1.8,
+          "url": "{{content.image5_url}}",
+          "borderColor": "#C15F3C",
+          "borderWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 3.5,
+          "y": 5.9,
+          "w": 2.5,
+          "h": 0.4,
+          "fontSize": 12,
+          "color": "#FFFFFF",
+          "content": "{{content.image5_caption}}",
+          "lineSpacing": 1.1,
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "x": 6.2,
+          "y": 4.0,
+          "w": 2.5,
+          "h": 1.8,
+          "url": "{{content.image6_url}}",
+          "borderColor": "#C15F3C",
+          "borderWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 6.2,
+          "y": 5.9,
+          "w": 2.5,
+          "h": 0.4,
+          "fontSize": 12,
+          "color": "#FFFFFF",
+          "content": "{{content.image6_caption}}",
+          "lineSpacing": 1.1,
+          "align": "center"
+        }
+      ]
+    },
+    "description": "Professional 3x2 image gallery with Claude Code AI Agent styling - dark background, rust-orange borders, clean captions.",
+    "validation_rules": {
+      "min_images": 3,
+      "max_images": 6,
+      "image_format": ["jpg", "png", "webp"],
+      "background": "dark"
+    },
+    "error_recovery": {
+      "image_load_fail": "use_placeholder_with_border",
+      "missing_images": "adjust_grid_layout"
+    }
+  },
+  "numbered-list": {
+    "template": "numbered-list.hbs",
+    "pptxOpts": {
+      "bgColor": "#F4F3EE",
+      "elements": [
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 0.4,
+          "w": 8.4,
+          "h": 0.7,
+          "fontSize": 32,
+          "bold": true,
+          "color": "#000000",
+          "content": "{{content.title}}",
+          "lineSpacing": 1.1
+        },
+        {
+          "type": "text-bullets",
+          "x": 1.0,
+          "y": 1.3,
+          "w": 7.8,
+          "h": 4.0,
+          "fontSize": 20,
+          "color": "#000000",
+          "content": "{{content.items}}",
+          "lineSpacing": 1.6,
+          "numbering": true,
+          "numberColor": "#C15F3C",
+          "numberSize": 24,
+          "valign": "top"
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 5.5,
+          "w": 8.4,
+          "h": 0.4,
+          "fontSize": 14,
+          "color": "#7A7670",
+          "content": "{{content.summary}}",
+          "lineSpacing": 1.2,
+          "align": "center"
+        }
+      ]
+    },
+    "description": "Professional numbered list layout with Claude Code AI Agent styling - rust-orange numbers, clear hierarchy, generous spacing.",
+    "validation_rules": {
+      "min_items": 3,
+      "max_items": 7,
+      "numbering_style": "rust_orange_circles"
+    }
+  },
+  "hero-dashboard": {
+    "template": "hero-dashboard.hbs",
+    "pptxOpts": {
+      "bgColor": "#F8FAFC",
+      "elements": [
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 0.4,
+          "w": 8.4,
+          "h": 0.8,
+          "fontSize": 36,
+          "bold": true,
+          "color": "#1A1A1A",
+          "content": "{{content.title}}",
+          "lineSpacing": 1.1,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 1.4,
+          "w": 8.4,
+          "h": 0.5,
+          "fontSize": 18,
+          "color": "#6B7280",
+          "content": "{{content.subtitle}}",
+          "lineSpacing": 1.2,
+          "align": "center"
+        },
+        {
+          "type": "rect",
+          "x": 0.8,
+          "y": 2.2,
+          "w": 2.4,
+          "h": 1.2,
+          "fill": { "color": "#FFFFFF" },
+          "line": { "color": "#E5E7EB", "width": 1 },
+          "roundRect": { "rectRadius": 0.1 }
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 2.3,
+          "w": 2.4,
+          "h": 0.4,
+          "fontSize": 14,
+          "color": "#6B7280",
+          "content": "Total Revenue",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 2.8,
+          "w": 2.4,
+          "h": 0.5,
+          "fontSize": 24,
+          "bold": true,
+          "color": "#10B981",
+          "content": "${{content.total_revenue}}",
+          "align": "center"
+        },
+        {
+          "type": "rect",
+          "x": 3.4,
+          "y": 2.2,
+          "w": 2.4,
+          "h": 1.2,
+          "fill": { "color": "#FFFFFF" },
+          "line": { "color": "#E5E7EB", "width": 1 },
+          "roundRect": { "rectRadius": 0.1 }
+        },
+        {
+          "type": "text",
+          "x": 3.4,
+          "y": 2.3,
+          "w": 2.4,
+          "h": 0.4,
+          "fontSize": 14,
+          "color": "#6B7280",
+          "content": "Overall ROAS",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 3.4,
+          "y": 2.8,
+          "w": 2.4,
+          "h": 0.5,
+          "fontSize": 24,
+          "bold": true,
+          "color": "#3B82F6",
+          "content": "{{content.overall_roas}}x",
+          "align": "center"
+        },
+        {
+          "type": "rect",
+          "x": 6.0,
+          "y": 2.2,
+          "w": 2.4,
+          "h": 1.2,
+          "fill": { "color": "#FFFFFF" },
+          "line": { "color": "#E5E7EB", "width": 1 },
+          "roundRect": { "rectRadius": 0.1 }
+        },
+        {
+          "type": "text",
+          "x": 6.0,
+          "y": 2.3,
+          "w": 2.4,
+          "h": 0.4,
+          "fontSize": 14,
+          "color": "#6B7280",
+          "content": "Total Impressions",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 6.0,
+          "y": 2.8,
+          "w": 2.4,
+          "h": 0.5,
+          "fontSize": 24,
+          "bold": true,
+          "color": "#8B5CF6",
+          "content": "{{content.total_impressions}}",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 4.0,
+          "w": 8.4,
+          "h": 0.8,
+          "fontSize": 20,
+          "bold": true,
+          "color": "#1A1A1A",
+          "content": "Performance Overview",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 5.0,
+          "w": 8.4,
+          "h": 1.0,
+          "fontSize": 16,
+          "color": "#6B7280",
+          "content": "Channel performance shows strong results across all marketing channels with consistent ROAS performance and growing impressions.",
+          "align": "center",
+          "lineSpacing": 1.4
+        }
+      ]
+    },
+    "description": "Executive dashboard with KPI cards and mini-charts - perfect for high-level performance overview.",
+    "validation_rules": {
+      "required_content": ["title"],
+      "min_kpi_cards": 3,
+      "max_mini_charts": 2,
+      "dashboard_style": "kpi_focused"
+    }
+  },
+  "comparison-matrix": {
+    "template": "comparison-matrix.hbs",
+    "pptxOpts": {
+      "bgColor": "#F8FAFC",
+      "elements": [
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 0.4,
+          "w": 8.4,
+          "h": 0.7,
+          "fontSize": 32,
+          "bold": true,
+          "color": "#1A1A1A",
+          "content": "{{content.title}}",
+          "lineSpacing": 1.1,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 1.3,
+          "w": 2.5,
+          "h": 0.5,
+          "fontSize": 18,
+          "bold": true,
+          "color": "#1A1A1A",
+          "content": "{{content.left_channel}}",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 3.5,
+          "y": 1.3,
+          "w": 1.0,
+          "h": 0.5,
+          "fontSize": 16,
+          "bold": true,
+          "color": "#6B7280",
+          "content": "VS",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 5.0,
+          "y": 1.3,
+          "w": 2.5,
+          "h": 0.5,
+          "fontSize": 18,
+          "bold": true,
+          "color": "#1A1A1A",
+          "content": "{{content.right_channel}}",
+          "align": "center"
+        },
+        {
+          "type": "rect",
+          "x": 0.8,
+          "y": 2.0,
+          "w": 2.5,
+          "h": 1.8,
+          "fill": { "color": "#FFFFFF" },
+          "line": { "color": "#10B981", "width": 3 },
+          "roundRect": { "rectRadius": 0.1 }
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 2.2,
+          "w": 2.5,
+          "h": 0.4,
+          "fontSize": 16,
+          "bold": true,
+          "color": "#10B981",
+          "content": "WINNER",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 2.7,
+          "w": 2.5,
+          "h": 0.4,
+          "fontSize": 20,
+          "bold": true,
+          "color": "#1A1A1A",
+          "content": "{{content.left_metric}}",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 3.2,
+          "w": 2.5,
+          "h": 0.4,
+          "fontSize": 14,
+          "color": "#6B7280",
+          "content": "{{content.left_value}}",
+          "align": "center"
+        },
+        {
+          "type": "rect",
+          "x": 5.0,
+          "y": 2.0,
+          "w": 2.5,
+          "h": 1.8,
+          "fill": { "color": "#FFFFFF" },
+          "line": { "color": "#EF4444", "width": 3 },
+          "roundRect": { "rectRadius": 0.1 }
+        },
+        {
+          "type": "text",
+          "x": 5.0,
+          "y": 2.2,
+          "w": 2.5,
+          "h": 0.4,
+          "fontSize": 16,
+          "bold": true,
+          "color": "#EF4444",
+          "content": "CHALLENGER",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 5.0,
+          "y": 2.7,
+          "w": 2.5,
+          "h": 0.4,
+          "fontSize": 20,
+          "bold": true,
+          "color": "#1A1A1A",
+          "content": "{{content.right_metric}}",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 5.0,
+          "y": 3.2,
+          "w": 2.5,
+          "h": 0.4,
+          "fontSize": 14,
+          "color": "#6B7280",
+          "content": "{{content.right_value}}",
+          "align": "center"
+        },
+        {
+          "type": "chart",
+          "x": 0.8,
+          "y": 4.2,
+          "w": 8.4,
+          "h": 2.5,
+          "chartType": "bar",
+          "chartColors": ["#10B981", "#3B82F6"],
+          "data": "{{chartData.comparisonBar}}",
+          "showLegend": true,
+          "title": "{{content.comparison_title}}"
+        }
+      ]
+    },
+    "description": "Side-by-side channel comparison with winner/loser indicators and performance metrics.",
+    "validation_rules": {
+      "required_content": ["title", "left_channel", "right_channel"],
+      "comparison_indicators": ["winner", "challenger"],
+      "min_metrics": 2,
+      "matrix_style": "competitive"
+    }
+  },
+  "story-narrative": {
+    "template": "story-narrative.hbs",
+    "pptxOpts": {
+      "bgColor": "#1A1A1A",
+      "elements": [
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 0.4,
+          "w": 8.4,
+          "h": 0.8,
+          "fontSize": 36,
+          "bold": true,
+          "color": "#FFFFFF",
+          "content": "{{content.title}}",
+          "lineSpacing": 1.1,
+          "align": "center"
+        },
+        {
+          "type": "rect",
+          "x": 0.8,
+          "y": 1.5,
+          "w": 1.8,
+          "h": 0.6,
+          "fill": { "color": "#3B82F6" },
+          "roundRect": { "rectRadius": 0.3 }
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 1.5,
+          "w": 1.8,
+          "h": 0.6,
+          "fontSize": 18,
+          "bold": true,
+          "color": "#FFFFFF",
+          "content": "SETUP",
+          "align": "center",
+          "valign": "middle"
+        },
+        {
+          "type": "text",
+          "x": 2.8,
+          "y": 1.5,
+          "w": 6.4,
+          "h": 0.6,
+          "fontSize": 16,
+          "color": "#FFFFFF",
+          "content": "{{content.setup}}",
+          "valign": "middle"
+        },
+        {
+          "type": "rect",
+          "x": 0.8,
+          "y": 2.4,
+          "w": 1.8,
+          "h": 0.6,
+          "fill": { "color": "#F59E0B" },
+          "roundRect": { "rectRadius": 0.3 }
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 2.4,
+          "w": 1.8,
+          "h": 0.6,
+          "fontSize": 18,
+          "bold": true,
+          "color": "#FFFFFF",
+          "content": "CONFLICT",
+          "align": "center",
+          "valign": "middle"
+        },
+        {
+          "type": "text",
+          "x": 2.8,
+          "y": 2.4,
+          "w": 6.4,
+          "h": 0.6,
+          "fontSize": 16,
+          "color": "#FFFFFF",
+          "content": "{{content.conflict}}",
+          "valign": "middle"
+        },
+        {
+          "type": "rect",
+          "x": 0.8,
+          "y": 3.3,
+          "w": 1.8,
+          "h": 0.6,
+          "fill": { "color": "#10B981" },
+          "roundRect": { "rectRadius": 0.3 }
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 3.3,
+          "w": 1.8,
+          "h": 0.6,
+          "fontSize": 18,
+          "bold": true,
+          "color": "#FFFFFF",
+          "content": "RESOLUTION",
+          "align": "center",
+          "valign": "middle"
+        },
+        {
+          "type": "text",
+          "x": 2.8,
+          "y": 3.3,
+          "w": 6.4,
+          "h": 0.6,
+          "fontSize": 16,
+          "color": "#FFFFFF",
+          "content": "{{content.resolution}}",
+          "valign": "middle"
+        },
+        {
+          "type": "chart",
+          "x": 0.8,
+          "y": 4.2,
+          "w": 8.4,
+          "h": 2.5,
+          "chartType": "line",
+          "chartColors": ["#3B82F6", "#F59E0B", "#10B981"],
+          "data": "{{chartData.storyProgression}}",
+          "showLegend": false,
+          "title": "{{content.narrative_title}}"
+        },
+        {
+          "type": "text",
+          "x": 0.8,
+          "y": 6.9,
+          "w": 8.4,
+          "h": 0.4,
+          "fontSize": 14,
+          "color": "#9CA3AF",
+          "content": "{{content.moral}}",
+          "align": "center"
+        }
+      ]
+    },
+    "description": "Cinematic storytelling layout with progressive disclosure, narrative elements, and visual flow - perfect for compelling data stories.",
+    "validation_rules": {
+      "required_content": ["title", "setup", "conflict", "resolution"],
+      "narrative_stages": ["setup", "conflict", "resolution"],
+      "story_elements": ["hero", "villain", "mentor"],
+      "visual_flow": "progressive_disclosure"
+    }
+  }
+}

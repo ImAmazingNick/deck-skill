@@ -1,0 +1,121 @@
+{
+  "campaign": "Q4 2025 Marketing Performance Analysis",
+  "period": "2025-Q4",
+  "generated_at": "2025-10-17T10:00:00Z",
+  "summary": {
+    "total_channels": 5,
+    "total_impressions": 1250000,
+    "total_clicks": 62500,
+    "total_conversions": 9375,
+    "total_spend": 45000,
+    "total_revenue": 375000,
+    "overall_roas": 8.33,
+    "best_performing_channel": "Email Marketing"
+  },
+  "channels": [
+    {
+      "name": "Email Marketing",
+      "platform": "Internal ESP",
+      "category": "Direct",
+      "impressions": 150000,
+      "clicks": 7500,
+      "conversions": 1125,
+      "spend": 5000,
+      "revenue": 45000,
+      "ctr": 0.05,
+      "cvr": 0.15,
+      "cpc": 0.67,
+      "roas": 9.0,
+      "roi": 800,
+      "status": "active"
+    },
+    {
+      "name": "Social Media",
+      "platform": "Meta/Facebook",
+      "category": "Paid Social",
+      "impressions": 300000,
+      "clicks": 12000,
+      "conversions": 1800,
+      "spend": 8000,
+      "revenue": 72000,
+      "ctr": 0.04,
+      "cvr": 0.15,
+      "cpc": 0.67,
+      "roas": 9.0,
+      "roi": 800,
+      "status": "active"
+    },
+    {
+      "name": "Google Ads",
+      "platform": "Google Search",
+      "category": "Search",
+      "impressions": 250000,
+      "clicks": 15000,
+      "conversions": 2250,
+      "spend": 12000,
+      "revenue": 90000,
+      "ctr": 0.06,
+      "cvr": 0.15,
+      "cpc": 0.80,
+      "roas": 7.5,
+      "roi": 650,
+      "status": "active"
+    },
+    {
+      "name": "Content Marketing",
+      "platform": "Organic Search",
+      "category": "Organic",
+      "impressions": 400000,
+      "clicks": 20000,
+      "conversions": 3000,
+      "spend": 2000,
+      "revenue": 120000,
+      "ctr": 0.05,
+      "cvr": 0.15,
+      "cpc": 0.10,
+      "roas": 60.0,
+      "roi": 5900,
+      "status": "active"
+    },
+    {
+      "name": "Influencer Partnerships",
+      "platform": "Various Platforms",
+      "category": "Influencer",
+      "impressions": 150000,
+      "clicks": 8000,
+      "conversions": 1200,
+      "spend": 18000,
+      "revenue": 46000,
+      "ctr": 0.053,
+      "cvr": 0.15,
+      "cpc": 2.25,
+      "roas": 2.56,
+      "roi": 156,
+      "status": "underperforming"
+    }
+  ],
+  "trends": {
+    "weekly_performance": [
+      {"week": "Week 1", "impressions": 250000, "conversions": 1875},
+      {"week": "Week 2", "impressions": 275000, "conversions": 2063},
+      {"week": "Week 3", "impressions": 300000, "conversions": 2250},
+      {"week": "Week 4", "impressions": 325000, "conversions": 2438},
+      {"week": "Week 5", "impressions": 350000, "conversions": 2625}
+    ]
+  },
+  "branding": {
+    "primary_color": "#1a73e8",
+    "secondary_color": "#34a853",
+    "accent_color": "#ea4335",
+    "font_family": "Arial",
+    "logo_url": "https://example.com/logo.png",
+    "company_name": "Marketing Analytics Corp"
+  },
+  "insights": [
+    "Email Marketing shows the highest ROAS at 9.0x with 800% ROI",
+    "Content Marketing delivers exceptional efficiency with 60.0x ROAS",
+    "Google Ads provides consistent performance with 7.5x ROAS",
+    "Influencer Partnerships need optimization - currently underperforming at 2.56x ROAS",
+    "Overall campaign ROAS of 8.33x exceeds industry benchmarks"
+  ]
+}

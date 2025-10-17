@@ -1,0 +1,76 @@
+{{!-- Marketing Deck Template --}}
+{{!-- This is a Handlebars template for custom slide layouts --}}
+{{!-- Currently used for reference; deck generation uses direct PptxGenJS API --}}
+
+{{#each slides}}
+<div class="slide" data-type="{{type}}">
+  {{#if (eq type "title")}}
+    <div class="title-slide">
+      <h1 class="title">{{campaign}}</h1>
+      <h2 class="subtitle">{{period}} • {{total_channels}} Channels</h2>
+      <div class="branding">{{company_name}}</div>
+    </div>
+  {{/if}}
+
+  {{#if (eq type "summary")}}
+    <div class="summary-slide">
+      <h1>Executive Summary</h1>
+      <div class="metrics-grid">
+        <div class="metric">
+          <span class="label">Total Impressions:</span>
+          <span class="value">{{formatNumber total_impressions}}</span>
+        </div>
+        <div class="metric">
+          <span class="label">Total Conversions:</span>
+          <span class="value">{{formatNumber total_conversions}}</span>
+        </div>
+        <div class="metric">
+          <span class="label">Overall ROAS:</span>
+          <span class="value">{{overall_roas}}x</span>
+        </div>
+        <div class="metric">
+          <span class="label">Best Channel:</span>
+          <span class="value">{{best_performing_channel}}</span>
+        </div>
+      </div>
+    </div>
+  {{/if}}
+
+  {{#if (eq type "channel")}}
+    <div class="channel-slide">
+      <h1>{{channel.name}} Performance</h1>
+      <div class="channel-metrics">
+        {{#each channel.metrics}}
+        <div class="metric-item">
+          <span class="metric-label">{{label}}:</span>
+          <span class="metric-value">{{value}}</span>
+        </div>
+        {{/each}}
+      </div>
+      <div class="performance-indicator" data-category="{{channel.performance_category}}">
+        Performance: {{channel.performance_category}}
+      </div>
+    </div>
+  {{/if}}
+
+  {{#if (eq type "insights")}}
+    <div class="insights-slide">
+      <h1>Key Insights & Recommendations</h1>
+      <ul class="insights-list">
+        {{#each insights}}
+        <li class="insight-item">{{this}}</li>
+        {{/each}}
+      </ul>
+    </div>
+  {{/if}}
+
+  {{#if (eq type "chart")}}
+    <div class="chart-slide">
+      <h1>{{chart.title}}</h1>
+      <div class="chart-placeholder" data-type="{{chart.type}}" data-data="{{JSONstringify chart.data}}">
+        <!-- Chart will be rendered here -->
+      </div>
+    </div>
+  {{/if}}
+</div>
+{{/each}}

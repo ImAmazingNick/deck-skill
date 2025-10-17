@@ -1,0 +1,35 @@
+{{!-- Claude Code AI Agent Brand Showcase Template --}}
+<div class="slide slide-brand-showcase">
+  <div class="slide-header">
+    <h1 class="slide-title">{{content.title}}</h1>
+  </div>
+
+  <div class="brand-showcase-grid">
+    <div class="brand-section">
+      <h2 class="brand-section-title">Primary Colors</h2>
+      <div class="brand-content">
+        {{#each (split content.colors "\n")}}
+          <div class="color-item">{{this}}</div>
+        {{/each}}
+      </div>
+    </div>
+
+    <div class="brand-section">
+      <h2 class="brand-section-title">Typography System</h2>
+      <div class="brand-content">
+        {{#each (split content.typography "\n")}}
+          <div class="typography-item">{{this}}</div>
+        {{/each}}
+      </div>
+    </div>
+
+    <div class="brand-section">
+      <h2 class="brand-section-title">Visual Principles</h2>
+      <div class="brand-content">
+        {{#each (split content.principles "\n")}}
+          <div class="principle-item">{{this}}</div>
+        {{/each}}
+      </div>
+    </div>
+  </div>
+</div>

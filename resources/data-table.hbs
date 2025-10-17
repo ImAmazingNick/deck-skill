@@ -1,0 +1,40 @@
+{{!-- Claude Code AI Agent Data Table Template --}}
+<div class="slide slide-data-table">
+  <div class="slide-header">
+    <h1 class="slide-title">{{content.title}}</h1>
+  </div>
+
+  <div class="table-container">
+    <table class="data-table">
+      {{#if chartData}}
+        {{#if chartData.headers}}
+        <thead>
+          <tr>
+            {{#each chartData.headers}}
+            <th class="table-header">{{this}}</th>
+            {{/each}}
+          </tr>
+        </thead>
+        {{/if}}
+
+        {{#if chartData.rows}}
+        <tbody>
+          {{#each chartData.rows}}
+          <tr class="{{#if @index_odd}}row-odd{{else}}row-even{{/if}}">
+            {{#each this}}
+            <td class="table-cell">{{this}}</td>
+            {{/each}}
+          </tr>
+          {{/each}}
+        </tbody>
+        {{/if}}
+      {{/if}}
+    </table>
+  </div>
+
+  {{#if content.caption}}
+  <div class="table-caption">
+    <p>{{content.caption}}</p>
+  </div>
+  {{/if}}
+</div>

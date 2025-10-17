@@ -1,0 +1,251 @@
+{
+  "version": "2.0.0",
+  "description": "Enhanced Typography System - Professional scaling and hierarchy for presentation decks",
+
+  "modular_scales": {
+    "golden_ratio": {
+      "name": "Golden Ratio (1.618)",
+      "ratio": 1.618,
+      "description": "Mathematically pleasing proportions, ideal for professional presentations",
+      "base_size": 16,
+      "scale": [0.618, 0.786, 1.0, 1.272, 1.618, 2.058, 2.618, 3.330, 4.236, 5.388]
+    },
+    "major_third": {
+      "name": "Major Third (1.25)",
+      "ratio": 1.25,
+      "description": "Balanced and readable, perfect for business presentations",
+      "base_size": 16,
+      "scale": [0.64, 0.8, 1.0, 1.25, 1.563, 1.953, 2.441, 3.052, 3.815, 4.768]
+    },
+    "perfect_fourth": {
+      "name": "Perfect Fourth (1.333)",
+      "ratio": 1.333,
+      "description": "Clean and structured, excellent for data-heavy presentations",
+      "base_size": 16,
+      "scale": [0.563, 0.75, 1.0, 1.333, 1.777, 2.369, 3.157, 4.209, 5.611, 7.478]
+    }
+  },
+
+  "typography_hierarchy": {
+    "display": {
+      "name": "Display",
+      "purpose": "Hero titles, main headings, presentation titles",
+      "font_weight": "bold",
+      "letter_spacing": -0.02,
+      "line_height": 1.1,
+      "max_length": 50,
+      "responsive_scale": {
+        "hero_slide": 1.2,
+        "normal_slide": 1.0,
+        "compact_slide": 0.9
+      }
+    },
+    "heading1": {
+      "name": "Heading 1",
+      "purpose": "Section headers, major slide titles",
+      "font_weight": "bold",
+      "letter_spacing": -0.01,
+      "line_height": 1.2,
+      "max_length": 40,
+      "responsive_scale": {
+        "hero_slide": 1.1,
+        "normal_slide": 1.0,
+        "compact_slide": 0.95
+      }
+    },
+    "heading2": {
+      "name": "Heading 2",
+      "purpose": "Sub-section headers, chart titles",
+      "font_weight": "semibold",
+      "letter_spacing": 0.0,
+      "line_height": 1.3,
+      "max_length": 35,
+      "responsive_scale": {
+        "hero_slide": 1.05,
+        "normal_slide": 1.0,
+        "compact_slide": 0.9
+      }
+    },
+    "heading3": {
+      "name": "Heading 3",
+      "purpose": "Feature titles, bullet headers",
+      "font_weight": "medium",
+      "letter_spacing": 0.01,
+      "line_height": 1.4,
+      "max_length": 30,
+      "responsive_scale": {
+        "hero_slide": 1.0,
+        "normal_slide": 1.0,
+        "compact_slide": 0.85
+      }
+    },
+    "body_large": {
+      "name": "Body Large",
+      "purpose": "Primary content, main descriptions",
+      "font_weight": "regular",
+      "letter_spacing": 0.01,
+      "line_height": 1.5,
+      "max_length": 80,
+      "responsive_scale": {
+        "hero_slide": 1.1,
+        "normal_slide": 1.0,
+        "compact_slide": 0.9
+      }
+    },
+    "body": {
+      "name": "Body",
+      "purpose": "Standard text, bullet points",
+      "font_weight": "regular",
+      "letter_spacing": 0.0,
+      "line_height": 1.6,
+      "max_length": 70,
+      "responsive_scale": {
+        "hero_slide": 1.05,
+        "normal_slide": 1.0,
+        "compact_slide": 0.85
+      }
+    },
+    "body_small": {
+      "name": "Body Small",
+      "purpose": "Captions, secondary information",
+      "font_weight": "regular",
+      "letter_spacing": 0.01,
+      "line_height": 1.4,
+      "max_length": 60,
+      "responsive_scale": {
+        "hero_slide": 1.0,
+        "normal_slide": 1.0,
+        "compact_slide": 0.8
+      }
+    },
+    "caption": {
+      "name": "Caption",
+      "purpose": "Footnotes, source credits, small labels",
+      "font_weight": "light",
+      "letter_spacing": 0.02,
+      "line_height": 1.3,
+      "max_length": 50,
+      "responsive_scale": {
+        "hero_slide": 0.95,
+        "normal_slide": 1.0,
+        "compact_slide": 0.75
+      }
+    }
+  },
+
+  "contextual_scaling": {
+    "slide_types": {
+      "title_slide": {
+        "display_multiplier": 1.3,
+        "heading1_multiplier": 1.2,
+        "body_multiplier": 1.1,
+        "emphasis": "hero_focus"
+      },
+      "chart_dominant": {
+        "display_multiplier": 1.1,
+        "heading1_multiplier": 1.0,
+        "body_multiplier": 0.95,
+        "emphasis": "visual_balance"
+      },
+      "insights_split": {
+        "display_multiplier": 1.0,
+        "heading1_multiplier": 1.0,
+        "body_multiplier": 1.0,
+        "emphasis": "content_balance"
+      },
+      "summary_text": {
+        "display_multiplier": 0.9,
+        "heading1_multiplier": 0.95,
+        "body_multiplier": 1.05,
+        "emphasis": "readability"
+      }
+    },
+    "content_density": {
+      "sparse": {
+        "size_multiplier": 1.1,
+        "spacing_multiplier": 1.2
+      },
+      "normal": {
+        "size_multiplier": 1.0,
+        "spacing_multiplier": 1.0
+      },
+      "dense": {
+        "size_multiplier": 0.9,
+        "spacing_multiplier": 0.8
+      }
+    }
+  },
+
+  "accessibility": {
+    "contrast_ratios": {
+      "minimum": 4.5,
+      "preferred": 7.0,
+      "large_text_minimum": 3.0
+    },
+    "readable_sizes": {
+      "minimum_body": 14,
+      "minimum_large": 18,
+      "preferred_body": 16,
+      "preferred_large": 24
+    },
+    "dyslexia_friendly": {
+      "font_choice": "sans_serif_preferred",
+      "letter_spacing_minimum": 0.01,
+      "line_height_minimum": 1.4
+    }
+  },
+
+  "responsive_breakpoints": {
+    "mobile": {
+      "max_width": 768,
+      "scale_factor": 0.8,
+      "line_height_adjustment": 1.2
+    },
+    "tablet": {
+      "max_width": 1024,
+      "scale_factor": 0.9,
+      "line_height_adjustment": 1.1
+    },
+    "desktop": {
+      "max_width": 1920,
+      "scale_factor": 1.0,
+      "line_height_adjustment": 1.0
+    },
+    "presentation": {
+      "max_width": 1920,
+      "scale_factor": 1.1,
+      "line_height_adjustment": 0.95
+    }
+  },
+
+  "font_stacks": {
+    "display": {
+      "primary": "Montserrat, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+      "fallback": "Arial, Helvetica, sans-serif",
+      "purpose": "High-impact headings and titles"
+    },
+    "body": {
+      "primary": "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+      "fallback": "Arial, Helvetica, sans-serif",
+      "purpose": "Readable body text and content"
+    },
+    "monospace": {
+      "primary": "'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono', Consolas, monospace",
+      "fallback": "Courier New, monospace",
+      "purpose": "Code, data, and technical content"
+    }
+  },
+
+  "performance_optimization": {
+    "font_loading": {
+      "preload_critical": true,
+      "font_display": "swap",
+      "timeout_fallback": 3000
+    },
+    "subset_loading": {
+      "latin_basic": true,
+      "latin_extended": false,
+      "cyrillic": false
+    }
+  }
+}

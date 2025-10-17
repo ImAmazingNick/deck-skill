@@ -1,0 +1,22 @@
+{{!-- Claude Code AI Agent Testimonial Quote Template --}}
+<div class="slide slide-testimonial-quote">
+  <div class="slide-header">
+    <h1 class="slide-title">{{content.title}}</h1>
+  </div>
+
+  <div class="testimonial-container">
+    <blockquote class="testimonial-quote">
+      "{{content.quote}}"
+    </blockquote>
+
+    <div class="testimonial-attribution">
+      <cite class="testimonial-author">{{content.attribution}}</cite>
+    </div>
+
+    {{#if content.context}}
+    <div class="testimonial-context">
+      <p>{{content.context}}</p>
+    </div>
+    {{/if}}
+  </div>
+</div>

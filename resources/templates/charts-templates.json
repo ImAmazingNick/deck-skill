@@ -1,0 +1,227 @@
+{
+  "roiBar": {
+    "type": "bar",
+    "title": "Cross-Channel ROI Performance",
+    "description": "Professional bar chart showing ROI by channel with 3D effects",
+    "options": {
+      "chartColors": ["#1a73e8", "#34a853", "#ea4335", "#fbbc04", "#8ab4f8", "#81c995", "#ff8a80"],
+      "barDir": "col",
+      "barGrouping": "clustered",
+      "barGapWidthPct": 75,
+      "bar3DShape": "cylinder",
+      "v3DRotY": 15,
+      "shadow": {
+        "type": "outer",
+        "opacity": 0.3,
+        "blur": 3
+      },
+      "titleFontFace": "Calibri",
+      "titleFontSize": 20,
+      "titleColor": "#1a202c",
+      "titleBold": true,
+      "valAxisTitle": "ROI (%)",
+      "valAxisTitleFontSize": 14,
+      "valAxisLabelFontSize": 12,
+      "catAxisTitle": "Marketing Channels",
+      "catAxisTitleFontSize": 14,
+      "catAxisLabelFontSize": 10,
+      "catAxisLabelRotate": 45,
+      "showLegend": false,
+      "dataLabelColor": "#ffffff",
+      "dataLabelFontSize": 10,
+      "dataLabelFontBold": true,
+      "dataLabelPosition": "ctr",
+      "showValue": true,
+      "gridLine": {
+        "color": "#e2e8f0",
+        "size": 1
+      }
+    }
+  },
+  "roasBar": {
+    "type": "bar",
+    "title": "ROAS by Marketing Channel",
+    "description": "Professional ROAS comparison with gradient effects",
+    "options": {
+      "chartColors": ["#1a73e8", "#34a853", "#ea4335", "#fbbc04", "#8ab4f8"],
+      "barDir": "col",
+      "barGrouping": "clustered",
+      "barGapWidthPct": 100,
+      "bar3DShape": "rectangle",
+      "v3DRotY": 10,
+      "shadow": {
+        "type": "outer",
+        "opacity": 0.2
+      },
+      "titleFontFace": "Calibri",
+      "titleFontSize": 18,
+      "titleColor": "#2d3748",
+      "valAxisTitle": "ROAS (x)",
+      "valAxisTitleFontSize": 12,
+      "valAxisLabelFontSize": 11,
+      "catAxisLabelFontSize": 10,
+      "catAxisLabelRotate": 30,
+      "showLegend": false,
+      "dataLabelColor": "#1a202c",
+      "dataLabelFontSize": 9,
+      "showValue": true,
+      "dataLabelPosition": "outEnd",
+      "gridLine": {
+        "color": "#cbd5e0",
+        "size": 0.5
+      }
+    }
+  },
+  "conversionsLine": {
+    "type": "line",
+    "title": "Conversion Trends Over Time",
+    "description": "Smooth line chart showing conversion performance trends",
+    "options": {
+      "chartColors": ["#1a73e8", "#34a853", "#ea4335"],
+      "lineSize": 4,
+      "lineSmooth": true,
+      "lineDash": "solid",
+      "shadow": {
+        "type": "outer",
+        "opacity": 0.3,
+        "blur": 2
+      },
+      "titleFontFace": "Calibri",
+      "titleFontSize": 18,
+      "titleColor": "#2d3748",
+      "titleBold": true,
+      "valAxisTitle": "Conversions",
+      "valAxisTitleFontSize": 12,
+      "valAxisLabelFontSize": 11,
+      "catAxisTitle": "Time Period",
+      "catAxisTitleFontSize": 12,
+      "catAxisLabelFontSize": 10,
+      "showLegend": true,
+      "legendPos": "t",
+      "legendFontSize": 10,
+      "dataLabelColor": "#4a5568",
+      "dataLabelFontSize": 8,
+      "showValue": false,
+      "markerSize": 8,
+      "markerSymbol": "circle",
+      "gridLine": {
+        "color": "#e2e8f0",
+        "size": 1
+      }
+    }
+  },
+  "sharePie": {
+    "type": "doughnut",
+    "title": "Budget Allocation by Channel",
+    "description": "Professional doughnut chart showing spend distribution",
+    "options": {
+      "chartColors": ["#1a73e8", "#34a853", "#ea4335", "#fbbc04", "#8ab4f8", "#81c995", "#ff8a80"],
+      "holeSize": 60,
+      "titleFontFace": "Calibri",
+      "titleFontSize": 18,
+      "titleColor": "#2d3748",
+      "titleBold": true,
+      "showLegend": true,
+      "legendPos": "r",
+      "legendFontSize": 10,
+      "dataLabelColor": "#ffffff",
+      "dataLabelFontSize": 11,
+      "dataLabelFontBold": true,
+      "showPercent": true,
+      "dataLabelPosition": "ctr",
+      "shadow": {
+        "type": "outer",
+        "opacity": 0.2
+      }
+    }
+  },
+  "efficiencyRadar": {
+    "type": "radar",
+    "title": "Channel Efficiency Comparison",
+    "description": "Radar chart showing multi-dimensional efficiency scores",
+    "options": {
+      "chartColors": ["#1a73e8", "#34a853", "#ea4335", "#fbbc04", "#8ab4f8"],
+      "lineSize": 3,
+      "lineSmooth": true,
+      "fillOpacity": 0.1,
+      "titleFontFace": "Calibri",
+      "titleFontSize": 18,
+      "titleColor": "#2d3748",
+      "titleBold": true,
+      "showLegend": true,
+      "legendPos": "b",
+      "legendFontSize": 10,
+      "dataLabelColor": "#4a5568",
+      "dataLabelFontSize": 9,
+      "showValue": false,
+      "gridLine": {
+        "color": "#e2e8f0",
+        "size": 1
+      }
+    }
+  },
+  "spendRevenueCombo": {
+    "type": "bar",
+    "title": "Spend vs Revenue Analysis",
+    "description": "Combination chart showing spend and revenue side by side",
+    "options": {
+      "chartColors": ["#ea4335", "#34a853"],
+      "barDir": "col",
+      "barGrouping": "stacked",
+      "barGapWidthPct": 150,
+      "bar3DShape": "rectangle",
+      "v3DRotY": 8,
+      "shadow": {
+        "type": "outer",
+        "opacity": 0.15
+      },
+      "titleFontFace": "Calibri",
+      "titleFontSize": 18,
+      "titleColor": "#2d3748",
+      "valAxisTitle": "Amount ($)",
+      "valAxisTitleFontSize": 12,
+      "valAxisLabelFontSize": 10,
+      "catAxisLabelFontSize": 10,
+      "catAxisLabelRotate": 30,
+      "showLegend": true,
+      "legendPos": "t",
+      "legendFontSize": 10,
+      "dataLabelColor": "#ffffff",
+      "dataLabelFontSize": 9,
+      "showValue": true,
+      "dataLabelPosition": "ctr"
+    }
+  },
+  "performanceArea": {
+    "type": "area",
+    "title": "Performance Trends",
+    "description": "Area chart showing performance metrics over time",
+    "options": {
+      "chartColors": ["#1a73e8", "#34a853", "#ea4335"],
+      "lineSize": 2,
+      "lineSmooth": true,
+      "fillOpacity": 0.4,
+      "shadow": {
+        "type": "outer",
+        "opacity": 0.2
+      },
+      "titleFontFace": "Calibri",
+      "titleFontSize": 18,
+      "titleColor": "#2d3748",
+      "titleBold": true,
+      "valAxisTitle": "Performance Metrics",
+      "valAxisTitleFontSize": 12,
+      "valAxisLabelFontSize": 11,
+      "catAxisTitle": "Time Period",
+      "catAxisTitleFontSize": 12,
+      "catAxisLabelFontSize": 10,
+      "showLegend": true,
+      "legendPos": "t",
+      "legendFontSize": 10,
+      "gridLine": {
+        "color": "#e2e8f0",
+        "size": 1
+      }
+    }
+  }
+}

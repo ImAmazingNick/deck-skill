@@ -1,0 +1,35 @@
+{{!-- Funnel Radar Slide Template --}}
+{{!-- Title --}}
+{{#if content.title}}
+  <text x="0.5" y="0.3" w="9" h="0.8" fontSize="28" bold="true" color="{{brand.primaryColor}}">
+    {{{content.title}}}
+  </text>
+{{/if}}
+
+{{!-- Center radar chart --}}
+{{#if chartData}}
+  <chart type="radar" x="2" y="1.2" w="6" h="4" data="{{chartData}}" colors="{{brand.chartColors}}"/>
+{{/if}}
+
+{{!-- Left annotation --}}
+{{#if content.annotation}}
+  <text x="0.5" y="5.5" w="4" h="0.4" fontSize="12" color="{{brand.secondaryColor}}">
+    {{{content.annotation}}}
+  </text>
+{{/if}}
+
+{{!-- Right flow text --}}
+{{#if content.flow}}
+  <text x="5.5" y="5.5" w="4" h="0.4" fontSize="12" color="{{brand.secondaryColor}}">
+    {{{content.flow}}}
+  </text>
+{{/if}}
+
+{{!-- Optional funnel visualization --}}
+{{#if content.funnelSteps}}
+  {{#each content.funnelSteps}}
+    <text x="{{../x}}" y="{{y}}" w="2" h="0.3" fontSize="14" color="{{../brand.primaryColor}}">
+      {{{this}}}
+    </text>
+  {{/each}}
+{{/if}}

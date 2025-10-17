@@ -1,0 +1,41 @@
+{
+  "name": "marketing-deck-skill",
+  "version": "1.0.0",
+  "description": "Universal marketing deck generator skill for cross-channel analytics",
+  "main": "scripts/cli.js",
+  "type": "commonjs",
+  "scripts": {
+    "generate": "node scripts/cli.js generate",
+    "analyze": "node scripts/cli.js analyze",
+    "test": "jest",
+    "start": "node scripts/cli.js"
+  },
+  "keywords": [
+    "marketing",
+    "deck",
+    "pptx",
+    "pdf",
+    "analytics",
+    "cross-channel",
+    "claude-skill"
+  ],
+  "author": "Marketing Analytics Team",
+  "license": "MIT",
+  "dependencies": {
+    "pptxgenjs": "^3.12.0",
+    "jspdf": "^2.5.1",
+    "html2canvas": "^1.4.1",
+    "lodash": "^4.17.21",
+    "commander": "^11.1.0",
+    "papaparse": "^5.4.1",
+    "handlebars": "^4.7.8",
+    "d3-array": "^3.2.4",
+    "d3-scale": "^4.0.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

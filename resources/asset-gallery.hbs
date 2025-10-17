@@ -1,0 +1,50 @@
+{{!-- Claude Code AI Agent Asset Gallery Template --}}
+<div class="slide slide-asset-gallery">
+  <div class="slide-header">
+    <h1 class="slide-title">{{content.title}}</h1>
+  </div>
+
+  <div class="gallery-grid">
+    {{#if content.image1_url}}
+    <div class="gallery-item">
+      <img src="{{content.image1_url}}" alt="{{content.image1_caption}}" class="gallery-image" />
+      <div class="gallery-caption">{{content.image1_caption}}</div>
+    </div>
+    {{/if}}
+
+    {{#if content.image2_url}}
+    <div class="gallery-item">
+      <img src="{{content.image2_url}}" alt="{{content.image2_caption}}" class="gallery-image" />
+      <div class="gallery-caption">{{content.image2_caption}}</div>
+    </div>
+    {{/if}}
+
+    {{#if content.image3_url}}
+    <div class="gallery-item">
+      <img src="{{content.image3_url}}" alt="{{content.image3_caption}}" class="gallery-image" />
+      <div class="gallery-caption">{{content.image3_caption}}</div>
+    </div>
+    {{/if}}
+
+    {{#if content.image4_url}}
+    <div class="gallery-item">
+      <img src="{{content.image4_url}}" alt="{{content.image4_caption}}" class="gallery-image" />
+      <div class="gallery-caption">{{content.image4_caption}}</div>
+    </div>
+    {{/if}}
+
+    {{#if content.image5_url}}
+    <div class="gallery-item">
+      <img src="{{content.image5_url}}" alt="{{content.image5_caption}}" class="gallery-image" />
+      <div class="gallery-caption">{{content.image5_caption}}</div>
+    </div>
+    {{/if}}
+
+    {{#if content.image6_url}}
+    <div class="gallery-item">
+      <img src="{{content.image6_url}}" alt="{{content.image6_caption}}" class="gallery-image" />
+      <div class="gallery-caption">{{content.image6_caption}}</div>
+    </div>
+    {{/if}}
+  </div>
+</div>

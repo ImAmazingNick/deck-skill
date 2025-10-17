@@ -1,0 +1,25 @@
+{{!-- Claude Code AI Agent Numbered List Template --}}
+<div class="slide slide-numbered-list">
+  <div class="slide-header">
+    <h1 class="slide-title">{{content.title}}</h1>
+  </div>
+
+  <div class="numbered-list-container">
+    {{#if content.items}}
+      {{#each (split content.items "\n")}}
+        {{#if this}}
+        <div class="numbered-item">
+          <span class="number">{{@index_plus_one}}.</span>
+          <span class="item-text">{{this}}</span>
+        </div>
+        {{/if}}
+      {{/each}}
+    {{/if}}
+  </div>
+
+  {{#if content.summary}}
+  <div class="list-summary">
+    <p>{{content.summary}}</p>
+  </div>
+  {{/if}}
+</div>

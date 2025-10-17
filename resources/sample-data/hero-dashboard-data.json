@@ -1,0 +1,93 @@
+{
+  "campaign": "Executive Dashboard - Q4 2025",
+  "period": "2025-Q4",
+  "generated_at": "2025-10-18T16:00:00Z",
+  "summary": {
+    "total_channels": 3,
+    "total_impressions": 1250000,
+    "total_clicks": 62500,
+    "total_conversions": 9375,
+    "total_spend": 45000,
+    "total_revenue": 375000,
+    "overall_roas": 8.33,
+    "best_performing_channel": "Email Marketing"
+  },
+  "channels": [
+    {
+      "name": "Email Marketing",
+      "platform": "Advanced ESP",
+      "category": "Direct",
+      "impressions": 500000,
+      "clicks": 25000,
+      "conversions": 3750,
+      "spend": 15000,
+      "revenue": 150000,
+      "ctr": 0.05,
+      "cvr": 0.15,
+      "cpc": 0.60,
+      "roas": 10.0,
+      "roi": 900,
+      "status": "excellent"
+    },
+    {
+      "name": "Social Media",
+      "platform": "Premium Networks",
+      "category": "Paid Social",
+      "impressions": 500000,
+      "clicks": 25000,
+      "conversions": 3750,
+      "spend": 18000,
+      "revenue": 150000,
+      "ctr": 0.05,
+      "cvr": 0.15,
+      "cpc": 0.72,
+      "roas": 8.33,
+      "roi": 733,
+      "status": "good"
+    },
+    {
+      "name": "Content Marketing",
+      "platform": "SEO Optimized",
+      "category": "Organic",
+      "impressions": 250000,
+      "clicks": 12500,
+      "conversions": 1875,
+      "spend": 12000,
+      "revenue": 75000,
+      "ctr": 0.05,
+      "cvr": 0.15,
+      "cpc": 0.96,
+      "roas": 6.25,
+      "roi": 525,
+      "status": "developing"
+    }
+  ],
+  "dashboard_content": {
+    "title": "Executive Marketing Dashboard",
+    "subtitle": "Q4 2025 Performance Overview",
+    "kpi_highlights": [
+      "Revenue growth of 25% quarter-over-quarter",
+      "ROAS improved by 15% through channel optimization",
+      "Total impressions increased by 40% with expanded reach"
+    ],
+    "performance_insights": [
+      "Email Marketing leads with 10.0x ROAS",
+      "Social Media shows strong secondary performance",
+      "Content Marketing provides consistent baseline results"
+    ]
+  },
+  "branding": {
+    "primary_color": "#1a73e8",
+    "secondary_color": "#34a853",
+    "accent_color": "#ea4335",
+    "font_family": "Inter",
+    "company_name": "Marketing Analytics Corp",
+    "tagline": "Data-Driven Marketing Excellence"
+  },
+  "insights": [
+    "Dashboard shows strong overall marketing performance with clear optimization opportunities",
+    "Email channel delivers exceptional ROI, warranting increased investment",
+    "Social media provides scalable reach with competitive efficiency",
+    "Content marketing establishes long-term brand authority and organic growth"
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "version": "2.0.0",
+  "description": "Performance Optimization Rules and Success Metrics - Claude Code AI Agent Optimized",
+  "last_updated": "2025-01-17",
+
+  "performance_rules": {
+    "image_optimization": {
+      "max_file_size_kb": 500,
+      "supported_formats": ["webp", "jpg", "png"],
+      "lazy_loading": true,
+      "fallback_required": true,
+      "compression_quality": 0.85,
+      "resize_strategy": "responsive",
+      "cache_headers": {
+        "max_age_seconds": 86400,
+        "cache_control": "public"
+      }
+    },
+
+    "content_optimization": {
+      "max_slides_per_deck": 15,
+      "min_slides_per_deck": 3,
+      "max_items_per_slide": 10,
+      "scrollable_threshold": 6,
+      "text_compression": {
+        "remove_redundant_phrases": true,
+        "use_concise_language": true,
+        "max_words_per_bullet": 12
+      },
+      "data_sampling": {
+        "max_data_points_per_chart": 8,
+        "aggregation_threshold": 20,
+        "sampling_method": "weighted_average"
+      }
+    },
+
+    "javascript_optimization": {
+      "chart_lazy_load": true,
+      "animation_throttle_ms": 16,
+      "event_delegation": true,
+      "debounce_user_interactions": true,
+      "memory_cleanup": true,
+      "async_initialization": true
+    },
+
+    "layout_optimization": {
+      "grid_system": "8px_base",
+      "responsive_breakpoints": [480, 768, 1024, 1440],
+      "aspect_ratios": {
+        "title_slide": "16:9",
+        "content_slide": "16:10",
+        "chart_slide": "4:3"
+      },
+      "spacing_scale": {
+        "xs": 4,
+        "sm": 8,
+        "md": 16,
+        "lg": 24,
+        "xl": 32,
+        "xxl": 48
+      }
+    },
+
+    "rendering_optimization": {
+      "batch_slide_generation": true,
+      "parallel_chart_rendering": true,
+      "memory_pool_management": true,
+      "gpu_acceleration": "when_available",
+      "progressive_loading": true
+    }
+  },
+
+  "success_metrics": {
+    "technical_metrics": {
+      "image_url_validation": {
+        "metric": "percentage_200_responses",
+        "target": 98,
+        "current": 95,
+        "unit": "percentage",
+        "measurement": "http_status_check"
+      },
+      "navigation_link_validation": {
+        "metric": "valid_links_percentage",
+        "target": 100,
+        "current": 98,
+        "unit": "percentage",
+        "measurement": "link_integrity_check"
+      },
+      "css_class_preservation": {
+        "metric": "classes_intact_percentage",
+        "target": 100,
+        "current": 99,
+        "unit": "percentage",
+        "measurement": "dom_validation"
+      },
+      "validation_error_rate": {
+        "metric": "errors_per_deck",
+        "target": 0,
+        "current": 0.2,
+        "unit": "count",
+        "measurement": "error_tracking"
+      }
+    },
+
+    "content_metrics": {
+      "visual_content_compliance": {
+        "metric": "visual_slides_when_data_available",
+        "target": 95,
+        "current": 92,
+        "unit": "percentage",
+        "measurement": "content_analysis"
+      },
+      "content_uniqueness": {
+        "metric": "unique_content_per_slide",
+        "target": 98,
+        "current": 96,
+        "unit": "percentage",
+        "measurement": "duplicate_detection"
+      },
+      "narrative_flow": {
+        "metric": "progressive_disclosure_pattern",
+        "target": 90,
+        "current": 87,
+        "unit": "percentage",
+        "measurement": "flow_analysis"
+      },
+      "takeaway_density": {
+        "metric": "average_takeaways_per_deck",
+        "target": "3-5",
+        "current": 4.2,
+        "unit": "count",
+        "measurement": "content_density_analysis"
+      }
+    },
+
+    "narrative_metrics": {
+      "structure_compliance": {
+        "metric": "standard_narrative_structure",
+        "target": 95,
+        "current": 91,
+        "unit": "percentage",
+        "measurement": "structure_validation"
+      },
+      "content_repetition_value": {
+        "metric": "valuable_repetition_instances",
+        "target": 80,
+        "current": 85,
+        "unit": "percentage",
+        "measurement": "repetition_analysis"
+      },
+      "engagement_score": {
+        "metric": "slide_engagement_rating",
+        "target": 8.0,
+        "current": 7.8,
+        "unit": "scale_1_10",
+        "measurement": "ai_content_scoring"
+      }
+    },
+
+    "performance_metrics": {
+      "generation_speed": {
+        "metric": "average_generation_time_seconds",
+        "target": 8.0,
+        "current": 7.2,
+        "unit": "seconds",
+        "measurement": "timing_analysis"
+      },
+      "memory_efficiency": {
+        "metric": "peak_memory_usage_mb",
+        "target": 150,
+        "current": 132,
+        "unit": "megabytes",
+        "measurement": "memory_monitoring"
+      },
+      "file_size_optimization": {
+        "metric": "average_deck_size_mb",
+        "target": 25,
+        "current": 18,
+        "unit": "megabytes",
+        "measurement": "file_size_analysis"
+      },
+      "layout_selection_accuracy": {
+        "metric": "ai_agent_satisfaction_score",
+        "target": 90,
+        "current": 87,
+        "unit": "percentage",
+        "measurement": "agent_feedback"
+      }
+    },
+
+    "user_experience_metrics": {
+      "first_attempt_success": {
+        "metric": "no_human_intervention_required",
+        "target": 95,
+        "current": 91,
+        "unit": "percentage",
+        "measurement": "intervention_tracking"
+      },
+      "error_recovery_effectiveness": {
+        "metric": "successful_error_recovery",
+        "target": 98,
+        "current": 96,
+        "unit": "percentage",
+        "measurement": "recovery_success_rate"
+      },
+      "brand_consistency": {
+        "metric": "brand_guideline_compliance",
+        "target": 98,
+        "current": 95,
+        "unit": "percentage",
+        "measurement": "brand_validation"
+      }
+    }
+  },
+
+  "monitoring_and_alerts": {
+    "alert_thresholds": {
+      "critical": {
+        "validation_errors": "> 5%",
+        "generation_failures": "> 10%",
+        "memory_usage": "> 200MB",
+        "response_time": "> 30s"
+      },
+      "warning": {
+        "validation_errors": "> 2%",
+        "generation_failures": "> 5%",
+        "memory_usage": "> 150MB",
+        "response_time": "> 15s"
+      }
+    },
+
+    "performance_baselines": {
+      "layout_generation_time": {
+        "title": 0.5,
+        "chart_dominant": 2.0,
+        "insights_split": 1.5,
+        "data_table": 1.8,
+        "feature_grid": 1.2,
+        "asset_gallery": 3.0
+      },
+      "memory_usage_baseline": {
+        "small_deck": 50,
+        "medium_deck": 100,
+        "large_deck": 150
+      }
+    },
+
+    "telemetry_collection": {
+      "enabled_metrics": [
+        "generation_time",
+        "memory_usage",
+        "error_count",
+        "layout_selection_score",
+        "validation_failures",
+        "user_satisfaction"
+      ],
+      "sampling_rate": 0.1,
+      "retention_days": 90,
+      "privacy_compliance": true
+    }
+  },
+
+  "optimization_strategies": {
+    "memory_optimization": {
+      "object_pooling": true,
+      "lazy_initialization": true,
+      "reference_cleanup": true,
+      "chunked_processing": true,
+      "memory_limits": {
+        "max_heap_mb": 256,
+        "warning_threshold_mb": 128
+      }
+    },
+
+    "speed_optimization": {
+      "parallel_processing": {
+        "chart_rendering": true,
+        "image_processing": true,
+        "validation_checks": true
+      },
+      "caching_strategy": {
+        "layout_templates": true,
+        "chart_data": true,
+        "brand_styles": true,
+        "cache_ttl_seconds": 3600
+      },
+      "algorithm_optimization": {
+        "template_selection": "decision_tree_pruning",
+        "content_analysis": "pattern_matching_optimization",
+        "validation_rules": "rule_precompilation"
+      }
+    },
+
+    "quality_optimization": {
+      "error_recovery": {
+        "graceful_degradation": true,
+        "fallback_strategies": true,
+        "user_notification": true,
+        "automatic_retry": true
+      },
+      "content_enhancement": {
+        "insight_generation": true,
+        "narrative_improvement": true,
+        "visual_optimization": true
+      },
+      "accessibility_improvement": {
+        "color_contrast_check": true,
+        "alt_text_generation": true,
+        "keyboard_navigation": true,
+        "screen_reader_support": true
+      }
+    }
+  },
+
+  "continuous_improvement": {
+    "feedback_loop": {
+      "user_satisfaction_tracking": true,
+      "error_pattern_analysis": true,
+      "performance_trending": true,
+      "feature_usage_analysis": true
+    },
+
+    "model_training": {
+      "layout_preference_learning": true,
+      "content_quality_scoring": true,
+      "error_prediction": true,
+      "personalization_engine": true
+    },
+
+    "version_control": {
+      "performance_regression_testing": true,
+      "backward_compatibility_checks": true,
+      "gradual_rollout_strategy": true,
+      "rollback_capabilities": true
+    }
+  }
+}

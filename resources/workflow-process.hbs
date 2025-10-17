@@ -1,0 +1,70 @@
+{{!-- Claude Code AI Agent Workflow Process Template --}}
+<div class="slide slide-workflow-process">
+  <div class="slide-header">
+    <h1 class="slide-title">{{content.title}}</h1>
+  </div>
+
+  <div class="workflow-steps">
+    {{#if content.step1_title}}
+    <div class="workflow-step">
+      <div class="step-number">1</div>
+      <div class="step-content">
+        <h3 class="step-title">{{content.step1_title}}</h3>
+        <p class="step-description">{{content.step1_desc}}</p>
+      </div>
+    </div>
+    {{/if}}
+
+    {{#if content.step2_title}}
+    <div class="workflow-step">
+      <div class="step-number">2</div>
+      <div class="step-content">
+        <h3 class="step-title">{{content.step2_title}}</h3>
+        <p class="step-description">{{content.step2_desc}}</p>
+      </div>
+    </div>
+    {{/if}}
+
+    {{#if content.step3_title}}
+    <div class="workflow-step">
+      <div class="step-number">3</div>
+      <div class="step-content">
+        <h3 class="step-title">{{content.step3_title}}</h3>
+        <p class="step-description">{{content.step3_desc}}</p>
+      </div>
+    </div>
+    {{/if}}
+
+    {{#if content.step4_title}}
+    <div class="workflow-step">
+      <div class="step-number">4</div>
+      <div class="step-content">
+        <h3 class="step-title">{{content.step4_title}}</h3>
+        <p class="step-description">{{content.step4_desc}}</p>
+      </div>
+    </div>
+    {{/if}}
+
+    {{#if content.step5_title}}
+    <div class="workflow-step">
+      <div class="step-number">5</div>
+      <div class="step-content">
+        <h3 class="step-title">{{content.step5_title}}</h3>
+        <p class="step-description">{{content.step5_desc}}</p>
+      </div>
+    </div>
+    {{/if}}
+  </div>
+
+  {{#if content.outcome}}
+  <div class="workflow-outcome">
+    <h2 class="outcome-title">Outcome: {{content.outcome}}</h2>
+  </div>
+  {{/if}}
+
+  {{#if content.insight}}
+  <div class="workflow-insight">
+    <p>{{content.insight}}</p>
+  </div>
+  {{/if}}
+</div>

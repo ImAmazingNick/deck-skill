@@ -1,0 +1,6 @@
+Channel,Platform,Category,Impressions,Clicks,Conversions,Spend,Revenue,CTR,CVR,CPC,ROAS,ROI,Status
+Email Marketing,Internal ESP,Direct,150000,7500,1125,5000,45000,0.05,0.15,0.67,9.0,800,active
+Social Media,Meta/Facebook,Paid Social,300000,12000,1800,8000,72000,0.04,0.15,0.67,9.0,800,active
+Google Ads,Google Search,Search,250000,15000,2250,12000,90000,0.06,0.15,0.80,7.5,650,active
+Content Marketing,Organic Search,Organic,400000,20000,3000,2000,120000,0.05,0.15,0.10,60.0,5900,active
+Influencer Partnerships,Various Platforms,Influencer,150000,8000,1200,18000,46000,0.053,0.15,2.25,2.56,156,underperforming

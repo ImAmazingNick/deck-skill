@@ -1,0 +1,24 @@
+{{!-- Claude Code AI Agent Action CTA Template --}}
+<div class="slide slide-action-cta">
+  <div class="cta-header">
+    <h1 class="cta-title">{{content.title}}</h1>
+  </div>
+
+  {{#if content.subtitle}}
+  <div class="cta-subtitle">
+    <h2>{{content.subtitle}}</h2>
+  </div>
+  {{/if}}
+
+  <div class="cta-button-container">
+    <div class="cta-button">
+      {{content.cta_text}}
+    </div>
+  </div>
+
+  {{#if content.supporting_text}}
+  <div class="cta-supporting-text">
+    <p>{{content.supporting_text}}</p>
+  </div>
+  {{/if}}
+</div>

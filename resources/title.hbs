@@ -1,0 +1,26 @@
+{{!-- Title Slide Template --}}
+{{!-- Main headline --}}
+{{#if content.headline}}
+  <text x="2" y="2" w="6" h="1" fontSize="44" bold="true" align="center" color="{{brand.primaryColor}}">
+    {{{content.headline}}}
+  </text>
+{{/if}}
+
+{{!-- Subtitle --}}
+{{#if content.subtitle}}
+  <text x="2" y="3.5" w="6" h="0.5" fontSize="24" align="center" color="{{brand.secondaryColor}}">
+    {{{content.subtitle}}}
+  </text>
+{{/if}}
+
+{{!-- Footer --}}
+{{#if content.footer}}
+  <text x="2" y="4.5" w="6" h="0.3" fontSize="14" align="center" color="{{brand.textColor}}">
+    {{{content.footer}}}
+  </text>
+{{/if}}
+
+{{!-- Optional logo --}}
+{{#if content.logoPath}}
+  <image x="8" y="4.5" w="1.5" h="1" src="{{content.logoPath}}"/>
+{{/if}}

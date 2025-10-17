@@ -1,0 +1,119 @@
+[
+  {
+    "type": "title",
+    "title": "Claude Code AI Agent",
+    "subtitle": "Transforming Development Workflows with AI Intelligence"
+  },
+  {
+    "type": "brand-showcase",
+    "title": "Visual Identity & Design System",
+    "colors": "Primary Colors:\n• #C15F3C - Rust Orange (Actions, CTAs, emphasis)\n• #F4F3EE - Off-White Beige (backgrounds, subtle fills)\n• #000000 - Black (text, structural elements)\n• #B1ADA1 - Light Gray (secondary accents, borders)",
+    "typography": "Typography System:\n• Headlines: Copernicus Serif (authority & trust)\n• Body Text: Copernicus Serif (readability)\n• Data: System Sans-Serif (clarity)\n• Code: System Monospace (technical accuracy)",
+    "principles": "Design Principles:\n• Minimalist: Clean layouts with ample whitespace\n• Warm: Rust-orange accents for approachability\n• Professional: Serif typography for authority\n• Humanistic: Rounded elements and organic shapes"
+  },
+  {
+    "type": "chart-dominant",
+    "chart": "roiBar",
+    "title": "Exceptional ROI Performance",
+    "insight": "Claude Code AI Agent delivers industry-leading returns with 1,400%+ ROI across all implementations, demonstrating transformative business impact."
+  },
+  {
+    "type": "feature-grid",
+    "title": "AI-Powered Development Capabilities",
+    "feature1_title": "Intelligent Code Generation",
+    "feature1_desc": "Context-aware code completion that generates production-ready solutions with minimal input, reducing development time by 60%.",
+    "feature2_title": "Advanced Debugging",
+    "feature2_desc": "Proactive error detection and intelligent debugging suggestions that catch issues before they impact users, improving quality by 80%.",
+    "feature3_title": "Context Awareness",
+    "feature3_desc": "Deep understanding of codebase patterns, architecture, and development workflows for optimal suggestions, enhancing productivity by 70%.",
+    "feature4_title": "Real-time Collaboration",
+    "feature4_desc": "Seamless integration with development teams, providing insights and suggestions across the entire workflow, accelerating team velocity by 50%.",
+    "feature5_title": "Performance Optimization",
+    "feature5_desc": "Intelligent analysis of code patterns to suggest optimizations that improve speed and efficiency, boosting application performance by 40%.",
+    "feature6_title": "Security Intelligence",
+    "feature6_desc": "Proactive security vulnerability detection and remediation suggestions built into the development process, reducing security incidents by 75%."
+  },
+  {
+    "type": "insights-split",
+    "chart": "sharePie",
+    "title": "Strategic Insights & Performance Impact",
+    "bullets": "Claude Code AI Agent demonstrates exceptional ROI with 1,400%+ returns across all implementations\nDevelopment teams report 60-75% reduction in coding time while maintaining or improving code quality\nAI-powered debugging catches 80% more potential issues before they reach production\nContext-aware suggestions reduce architectural decisions by 70% through intelligent pattern recognition\nContinuous learning algorithms improve suggestion accuracy by 15-20% quarterly\nSecurity intelligence integration reduces vulnerability introduction by 75%",
+    "chartCaption": "Performance Distribution by Capability"
+  },
+  {
+    "type": "workflow-process",
+    "title": "The Claude Code AI Agent Workflow",
+    "step1_title": "AI Analysis",
+    "step1_desc": "Deep analysis of codebase, requirements, and development patterns to understand context and intent.",
+    "step2_title": "Intelligent Suggestions",
+    "step2_desc": "Generation of contextually relevant code suggestions, optimizations, and architectural improvements.",
+    "step3_title": "Collaborative Refinement",
+    "step3_desc": "Interactive refinement process where AI learns from developer feedback and preferences.",
+    "step4_title": "Quality Assurance",
+    "step4_desc": "Automated testing, security scanning, and performance validation of generated code.",
+    "step5_title": "Continuous Learning",
+    "step5_desc": "Ongoing learning from successful implementations to improve future suggestions and accuracy.",
+    "outcome": "Production-Ready Code with Enterprise-Grade Quality Assurance",
+    "insight": "Each step incorporates AI intelligence to accelerate development while ensuring code quality and security."
+  },
+  {
+    "type": "data-table",
+    "title": "Performance Metrics Comparison",
+    "caption": "Before/After Claude Code AI Agent Implementation"
+  },
+  {
+    "type": "asset-gallery",
+    "title": "Claude Code AI Agent in Action",
+    "image1_url": "https://via.placeholder.com/400x300/000000/C15F3C?text=Code+Generation+Demo",
+    "image1_caption": "AI-powered code generation transforming development workflows",
+    "image2_url": "https://via.placeholder.com/400x300/000000/C15F3C?text=Debugging+Interface",
+    "image2_caption": "Intelligent debugging suggestions with contextual insights",
+    "image3_url": "https://via.placeholder.com/400x300/000000/C15F3C?text=Collaboration+Dashboard",
+    "image3_caption": "Real-time team collaboration and knowledge sharing",
+    "image4_url": "https://via.placeholder.com/400x300/000000/C15F3C?text=Performance+Metrics",
+    "image4_caption": "Performance optimization results and efficiency gains",
+    "image5_url": "https://via.placeholder.com/400x300/000000/C15F3C?text=Security+Analysis",
+    "image5_caption": "Automated security vulnerability detection and remediation",
+    "image6_url": "https://via.placeholder.com/400x300/000000/C15F3C?text=Integration+Architecture",
+    "image6_caption": "Seamless integration with existing development workflows"
+  },
+  {
+    "type": "testimonial-quote",
+    "title": "Success Stories",
+    "quote": "Claude Code AI Agent has revolutionized our development workflow. What used to take days now takes hours, with code quality that's consistently exceptional.",
+    "attribution": "Sarah Chen, CTO",
+    "context": "TechFlow Solutions - Reduced development time by 65% while improving code quality metrics across all projects."
+  },
+  {
+    "type": "combo-bar-line",
+    "chart": "spendVsPerformance",
+    "title": "Investment vs. Performance Analysis",
+    "insight": "Claude Code AI Agent demonstrates superior efficiency with minimal investment delivering maximum performance gains across all development metrics.",
+    "legend": "Investment (Bars) | Performance Impact (Line)"
+  },
+  {
+    "type": "numbered-list",
+    "title": "Next Steps & Implementation",
+    "items": "Schedule a personalized demo to see Claude Code AI Agent in action\nReceive a comprehensive ROI assessment for your development team\nStart with a pilot project to experience the transformation firsthand\nJoin our community of forward-thinking development teams using AI assistance",
+    "summary": "Transform your development workflow with AI-powered intelligence and experience the future of software development."
+  },
+  {
+    "type": "testimonial-quote",
+    "title": "Technical Excellence",
+    "quote": "The AI's understanding of our complex architecture is uncanny. It doesn't just write code—it understands our business logic and constraints.",
+    "attribution": "Marcus Rodriguez, Lead Developer",
+    "context": "InnovateLab - Successfully deployed 12 major features with zero production incidents in the last quarter."
+  },
+  {
+    "type": "summary-text",
+    "title": "Why Choose Claude Code AI Agent?",
+    "body": "Claude Code AI Agent represents the next evolution in software development, combining cutting-edge artificial intelligence with deep understanding of development workflows.\n\nOur AI-powered platform doesn't just assist with coding—it transforms how development teams work, think, and deliver exceptional software products. By understanding context, learning from successful patterns, and providing intelligent suggestions, Claude Code AI Agent accelerates development while ensuring unparalleled code quality and security.\n\nThe results speak for themselves: 60-75% reduction in development time, 80% improvement in code quality, and 75% reduction in security vulnerabilities. But beyond the metrics, Claude Code AI Agent empowers development teams to focus on what matters most—solving complex problems and delivering innovative solutions that drive business success."
+  },
+  {
+    "type": "action-cta",
+    "title": "Experience the Future of Development",
+    "subtitle": "Transform your team's productivity with AI-powered intelligence",
+    "cta_text": "Schedule Your Demo",
+    "supporting_text": "Ready to revolutionize your development workflow? Let's discuss how Claude Code AI Agent can accelerate your team's success."
+  }
+]

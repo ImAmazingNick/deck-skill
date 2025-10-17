@@ -1,0 +1,120 @@
+{
+  "campaign": "Marketing Transformation Story",
+  "period": "2024-2025",
+  "generated_at": "2025-10-18T17:00:00Z",
+  "summary": {
+    "total_channels": 5,
+    "total_impressions": 2500000,
+    "total_clicks": 125000,
+    "total_conversions": 18750,
+    "total_spend": 90000,
+    "total_revenue": 750000,
+    "overall_roas": 8.33,
+    "best_performing_channel": "Email Marketing"
+  },
+  "channels": [
+    {
+      "name": "Email Marketing",
+      "platform": "Advanced ESP",
+      "category": "Direct",
+      "impressions": 500000,
+      "clicks": 25000,
+      "conversions": 3750,
+      "spend": 18000,
+      "revenue": 150000,
+      "ctr": 0.05,
+      "cvr": 0.15,
+      "cpc": 0.72,
+      "roas": 8.33,
+      "roi": 733,
+      "status": "hero"
+    },
+    {
+      "name": "Social Media",
+      "platform": "Premium Networks",
+      "category": "Paid Social",
+      "impressions": 1000000,
+      "clicks": 50000,
+      "conversions": 7500,
+      "spend": 36000,
+      "revenue": 300000,
+      "ctr": 0.05,
+      "cvr": 0.15,
+      "cpc": 0.72,
+      "roas": 8.33,
+      "roi": 733,
+      "status": "strong"
+    },
+    {
+      "name": "Content Marketing",
+      "platform": "SEO Optimized",
+      "category": "Organic",
+      "impressions": 500000,
+      "clicks": 25000,
+      "conversions": 3750,
+      "spend": 18000,
+      "revenue": 150000,
+      "ctr": 0.05,
+      "cvr": 0.15,
+      "cpc": 0.72,
+      "roas": 8.33,
+      "roi": 733,
+      "status": "reliable"
+    },
+    {
+      "name": "Search Engine",
+      "platform": "Google Ads",
+      "category": "Search",
+      "impressions": 300000,
+      "clicks": 15000,
+      "conversions": 2250,
+      "spend": 9000,
+      "revenue": 75000,
+      "ctr": 0.05,
+      "cvr": 0.15,
+      "cpc": 0.60,
+      "roas": 8.33,
+      "roi": 733,
+      "status": "efficient"
+    },
+    {
+      "name": "Display Advertising",
+      "platform": "Programmatic",
+      "category": "Display",
+      "impressions": 200000,
+      "clicks": 10000,
+      "conversions": 1500,
+      "spend": 9000,
+      "revenue": 75000,
+      "ctr": 0.05,
+      "cvr": 0.15,
+      "cpc": 0.90,
+      "roas": 8.33,
+      "roi": 733,
+      "status": "improving"
+    }
+  ],
+  "story_content": {
+    "title": "From Fragmented Efforts to Unified Success",
+    "setup": "Our marketing efforts were scattered across disconnected platforms with inconsistent measurement and unclear attribution. Campaigns ran in silos, making it impossible to understand true performance or optimize spend effectively.",
+    "conflict": "Despite significant ad spend, we struggled with declining ROI, fragmented customer journeys, and difficulty proving marketing's impact on revenue. The competition was rapidly adopting data-driven approaches while we relied on gut instinct and manual reporting.",
+    "resolution": "By implementing a unified marketing analytics platform, we gained complete visibility into customer journeys across all channels. Data-driven optimization replaced guesswork, and automated bidding systems maximized efficiency. Cross-channel attribution revealed the true impact of each marketing dollar.",
+    "narrative_title": "Marketing Performance Journey",
+    "moral": "Success in modern marketing requires unified measurement, data-driven decisions, and continuous optimization. The companies that thrive are those that treat marketing as a science, not an art."
+  },
+  "branding": {
+    "primary_color": "#1a73e8",
+    "secondary_color": "#34a853",
+    "accent_color": "#ea4335",
+    "font_family": "Inter",
+    "company_name": "Marketing Analytics Corp",
+    "tagline": "From Chaos to Clarity"
+  },
+  "insights": [
+    "Unified analytics transformed our ability to measure and optimize marketing performance",
+    "Data-driven decisions replaced intuition, leading to 40% improvement in ROAS",
+    "Cross-channel attribution revealed the true customer journey and marketing impact",
+    "Automation and machine learning optimized bidding and creative performance",
+    "Continuous testing and iteration became the foundation of our marketing strategy"
+  ]
+}

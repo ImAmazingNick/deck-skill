@@ -1,0 +1,149 @@
+{
+  "themes": {
+    "modern": {
+      "primaryColor": "#1a73e8",
+      "secondaryColor": "#34a853",
+      "accentColor": "#ea4335",
+      "backgroundColor": "#ffffff",
+      "textColor": "#202124",
+      "fontFamily": "Arial",
+      "chartColors": [
+        "#1a73e8",
+        "#34a853",
+        "#ea4335",
+        "#fbbc04",
+        "#8ab4f8",
+        "#81c995",
+        "#ff8a80"
+      ],
+      "chartFonts": {
+        "title": "Calibri",
+        "axis": "Calibri",
+        "dataLabel": "Calibri",
+        "legend": "Calibri"
+      },
+      "chartStyling": {
+        "shadowOpacity": 0.3,
+        "gridLineColor": "#e2e8f0",
+        "dataLabelColor": "#ffffff",
+        "axisLabelColor": "#4a5568"
+      }
+    },
+    "corporate": {
+      "primaryColor": "#2c5282",
+      "secondaryColor": "#3182ce",
+      "accentColor": "#e53e3e",
+      "backgroundColor": "#f7fafc",
+      "textColor": "#1a202c",
+      "fontFamily": "Calibri",
+      "chartColors": [
+        "#2c5282",
+        "#3182ce",
+        "#e53e3e",
+        "#38b2ac",
+        "#805ad5",
+        "#ed8936",
+        "#4a5568"
+      ],
+      "chartFonts": {
+        "title": "Calibri",
+        "axis": "Calibri",
+        "dataLabel": "Calibri",
+        "legend": "Calibri"
+      },
+      "chartStyling": {
+        "shadowOpacity": 0.2,
+        "gridLineColor": "#cbd5e0",
+        "dataLabelColor": "#ffffff",
+        "axisLabelColor": "#2d3748"
+      }
+    },
+    "creative": {
+      "primaryColor": "#9f7aea",
+      "secondaryColor": "#ed64a6",
+      "accentColor": "#f6ad55",
+      "backgroundColor": "#fefefe",
+      "textColor": "#2d3748",
+      "fontFamily": "Helvetica",
+      "chartColors": [
+        "#9f7aea",
+        "#ed64a6",
+        "#f6ad55",
+        "#68d391",
+        "#4fd1c0",
+        "#63b3ed",
+        "#f56565"
+      ],
+      "chartFonts": {
+        "title": "Helvetica",
+        "axis": "Helvetica",
+        "dataLabel": "Helvetica",
+        "legend": "Helvetica"
+      },
+      "chartStyling": {
+        "shadowOpacity": 0.4,
+        "gridLineColor": "#e6fffa",
+        "dataLabelColor": "#ffffff",
+        "axisLabelColor": "#4a5568"
+      }
+    }
+  },
+  "layoutDefaults": {
+    "padding": 0.5,
+    "margin": 0.25,
+    "bgColor": "#FFFFFF",
+    "textColor": "#202124",
+    "borderRadius": 0,
+    "shadow": false,
+    "responsive": {
+      "mobile": {
+        "fontScale": 0.8,
+        "spacingScale": 0.9
+      },
+      "tablet": {
+        "fontScale": 0.9,
+        "spacingScale": 0.95
+      }
+    }
+  },
+  "layouts": {
+    "title_slide": {
+      "background": "gradient",
+      "logo_position": "top-right",
+      "title_size": 44,
+      "subtitle_size": 24
+    },
+    "content_slide": {
+      "max_chart_elements": 6,
+      "text_columns": 2,
+      "image_max_width": 400
+    },
+    "summary_slide": {
+      "bullet_points": true,
+      "call_to_action": true,
+      "contact_info": true
+    }
+  },
+  "typography": {
+    "title": {
+      "size": 32,
+      "weight": "bold",
+      "color": "primary"
+    },
+    "heading": {
+      "size": 24,
+      "weight": "bold",
+      "color": "text"
+    },
+    "body": {
+      "size": 18,
+      "weight": "normal",
+      "color": "text"
+    },
+    "caption": {
+      "size": 14,
+      "weight": "normal",
+      "color": "secondary"
+    }
+  }
+}

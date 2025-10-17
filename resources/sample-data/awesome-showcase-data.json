@@ -1,0 +1,396 @@
+{
+  "campaign": "Marketing Excellence Showcase 2025",
+  "period": "2025-Q4",
+  "generated_at": "2025-10-17T10:00:00Z",
+  "company": "Improvado Solutions",
+  "summary": {
+    "total_channels": 5,
+    "total_impressions": 1250000,
+    "total_clicks": 62500,
+    "total_conversions": 9375,
+    "total_spend": 45000,
+    "total_revenue": 375000,
+    "overall_roas": 8.33,
+    "best_performing_channel": "Email Marketing"
+  },
+  "channels": [
+    {
+      "name": "Email Marketing",
+      "platform": "Internal ESP",
+      "category": "Direct",
+      "impressions": 150000,
+      "clicks": 7500,
+      "conversions": 1125,
+      "spend": 5000,
+      "revenue": 45000,
+      "ctr": 0.05,
+      "cvr": 0.15,
+      "cpc": 0.67,
+      "roas": 9.0,
+      "roi": 800,
+      "status": "active"
+    },
+    {
+      "name": "Social Media",
+      "platform": "Meta/Facebook",
+      "category": "Paid Social",
+      "impressions": 300000,
+      "clicks": 12000,
+      "conversions": 1800,
+      "spend": 8000,
+      "revenue": 72000,
+      "ctr": 0.04,
+      "cvr": 0.15,
+      "cpc": 0.67,
+      "roas": 9.0,
+      "roi": 800,
+      "status": "active"
+    },
+    {
+      "name": "Google Ads",
+      "platform": "Google Search",
+      "category": "Search",
+      "impressions": 400000,
+      "clicks": 20000,
+      "conversions": 3000,
+      "spend": 15000,
+      "revenue": 120000,
+      "ctr": 0.05,
+      "cvr": 0.15,
+      "cpc": 0.75,
+      "roas": 8.0,
+      "roi": 700,
+      "status": "active"
+    },
+    {
+      "name": "LinkedIn Ads",
+      "platform": "LinkedIn",
+      "category": "Professional Social",
+      "impressions": 200000,
+      "clicks": 8000,
+      "conversions": 1200,
+      "spend": 10000,
+      "revenue": 48000,
+      "ctr": 0.04,
+      "cvr": 0.15,
+      "cpc": 1.25,
+      "roas": 4.8,
+      "roi": 380,
+      "status": "active"
+    },
+    {
+      "name": "Content Marketing",
+      "platform": "Organic",
+      "category": "Content",
+      "impressions": 300000,
+      "clicks": 18000,
+      "conversions": 2250,
+      "spend": 7000,
+      "revenue": 90000,
+      "ctr": 0.06,
+      "cvr": 0.125,
+      "cpc": 0.39,
+      "roas": 12.86,
+      "roi": 1185,
+      "status": "active"
+    }
+  ],
+
+  "slides": [
+    {
+      "type": "title",
+      "title": "Marketing Excellence Showcase 2025",
+      "subtitle": "Advanced Analytics & Strategic Insights",
+      "content": "Discover the power of data-driven marketing with our comprehensive analytics platform"
+    },
+    {
+      "type": "hero-dashboard",
+      "title": "Executive Performance Dashboard",
+      "subtitle": "Q4 2025 Marketing Metrics Overview",
+      "kpis": [
+        {
+          "label": "Total Revenue",
+          "value": "$2.4M",
+          "change": "+24%",
+          "trend": "up",
+          "icon": "💰"
+        },
+        {
+          "label": "Conversion Rate",
+          "value": "3.8%",
+          "change": "+0.7%",
+          "trend": "up",
+          "icon": "🎯"
+        },
+        {
+          "label": "Customer Acquisition",
+          "value": "1,247",
+          "change": "+18%",
+          "trend": "up",
+          "icon": "👥"
+        },
+        {
+          "label": "ROI",
+          "value": "312%",
+          "change": "+45%",
+          "trend": "up",
+          "icon": "📈"
+        }
+      ]
+    },
+    {
+      "type": "comparison-matrix",
+      "title": "Channel Performance Comparison",
+      "subtitle": "Q4 2025 vs Q3 2025 Performance Analysis",
+      "channels": [
+        {
+          "name": "Google Ads",
+          "current": {
+            "spend": 45000,
+            "conversions": 892,
+            "cpa": 50.45,
+            "roas": 4.2
+          },
+          "previous": {
+            "spend": 38000,
+            "conversions": 756,
+            "cpa": 50.26,
+            "roas": 3.8
+          },
+          "winner": true
+        },
+        {
+          "name": "Facebook Ads",
+          "current": {
+            "spend": 32000,
+            "conversions": 634,
+            "cpa": 50.47,
+            "roas": 3.9
+          },
+          "previous": {
+            "spend": 29000,
+            "conversions": 523,
+            "cpa": 55.45,
+            "roas": 3.2
+          },
+          "winner": true
+        },
+        {
+          "name": "LinkedIn Ads",
+          "current": {
+            "spend": 18000,
+            "conversions": 234,
+            "cpa": 76.92,
+            "roas": 2.8
+          },
+          "previous": {
+            "spend": 15000,
+            "conversions": 189,
+            "cpa": 79.37,
+            "roas": 2.4
+          },
+          "winner": false
+        }
+      ]
+    },
+    {
+      "type": "story-narrative",
+      "title": "The Customer Journey Revolution",
+      "setup": {
+        "title": "The Challenge",
+        "content": "Traditional marketing was fragmented. Data silos prevented unified customer understanding. Campaign performance remained unclear despite significant ad spend.",
+        "visual": "📊"
+      },
+      "conflict": {
+        "title": "The Turning Point",
+        "content": "We implemented a unified analytics platform that connected all marketing channels, providing real-time insights and automated optimization.",
+        "visual": "⚡"
+      },
+      "resolution": {
+        "title": "The Transformation",
+        "content": "Marketing efficiency increased by 312%. Customer acquisition costs dropped 24%. Revenue grew 45% quarter-over-quarter.",
+        "visual": "🎯"
+      }
+    },
+    {
+      "type": "chart-dominant",
+      "title": "Revenue Growth Trajectory",
+      "subtitle": "Monthly Performance vs Targets",
+      "chartType": "line",
+      "data": {
+        "labels": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "datasets": [
+          {
+            "label": "Actual Revenue",
+            "data": [185000, 192000, 198000, 215000, 228000, 242000, 258000, 275000, 292000, 315000, 335000, 358000],
+            "borderColor": "#4CAF50",
+            "backgroundColor": "rgba(76, 175, 80, 0.1)"
+          },
+          {
+            "label": "Target Revenue",
+            "data": [180000, 185000, 190000, 195000, 200000, 205000, 210000, 215000, 220000, 225000, 230000, 235000],
+            "borderColor": "#2196F3",
+            "backgroundColor": "rgba(33, 150, 243, 0.1)",
+            "borderDash": [5, 5]
+          }
+        ]
+      }
+    },
+    {
+      "type": "insights-split",
+      "title": "Key Strategic Insights",
+      "subtitle": "Data-Driven Recommendations for Q1 2026",
+      "insights": [
+        {
+          "title": "Optimize Ad Spend Allocation",
+          "content": "Reallocate 25% of LinkedIn budget to Google Ads for 18% higher ROAS",
+          "impact": "High",
+          "icon": "💡"
+        },
+        {
+          "title": "Audience Targeting Enhancement",
+          "content": "Implement lookalike audiences across all platforms for 32% conversion lift",
+          "impact": "High",
+          "icon": "🎯"
+        },
+        {
+          "title": "Creative Performance Analysis",
+          "content": "A/B test video ads vs. carousel ads to identify optimal creative format",
+          "impact": "Medium",
+          "icon": "📱"
+        }
+      ],
+      "metrics": [
+        { "label": "Conversion Rate", "value": "3.8%", "change": "+0.7%" },
+        { "label": "Cost per Acquisition", "value": "$50.45", "change": "-$2.30" },
+        { "label": "Return on Ad Spend", "value": "4.2x", "change": "+0.4x" },
+        { "label": "Customer Lifetime Value", "value": "$1,247", "change": "+$189" }
+      ]
+    },
+    {
+      "type": "feature-grid",
+      "title": "Platform Capabilities",
+      "subtitle": "Why Choose Our Marketing Analytics Solution",
+      "features": [
+        {
+          "title": "Unified Analytics",
+          "description": "Connect all marketing channels into a single dashboard with real-time data synchronization",
+          "icon": "🔗",
+          "highlight": true
+        },
+        {
+          "title": "AI-Powered Insights",
+          "description": "Machine learning algorithms automatically identify optimization opportunities and trends",
+          "icon": "🤖",
+          "highlight": true
+        },
+        {
+          "title": "Automated Reporting",
+          "description": "Generate professional presentations and reports with one-click automation",
+          "icon": "📊",
+          "highlight": true
+        },
+        {
+          "title": "Advanced Attribution",
+          "description": "Multi-touch attribution modeling for accurate ROI measurement across customer journeys",
+          "icon": "🎯",
+          "highlight": false
+        },
+        {
+          "title": "Predictive Analytics",
+          "description": "Forecast campaign performance and optimize budgets with predictive modeling",
+          "icon": "🔮",
+          "highlight": false
+        },
+        {
+          "title": "Custom Dashboards",
+          "description": "Build personalized dashboards tailored to your specific business objectives",
+          "icon": "📈",
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "type": "testimonial-quote",
+      "title": "Client Success Story",
+      "subtitle": "How Acme Corp Transformed Their Marketing",
+      "quote": "The marketing analytics platform revolutionized our approach to digital advertising. We saw a 312% improvement in ROI within the first quarter, and our team can now make data-driven decisions with confidence.",
+      "author": "Sarah Johnson",
+      "position": "CMO, Acme Corporation",
+      "company": "Acme Corp",
+      "image": "👩‍💼",
+      "metrics": [
+        { "label": "ROI Improvement", "value": "312%" },
+        { "label": "Cost Reduction", "value": "24%" },
+        { "label": "Revenue Growth", "value": "45%" }
+      ]
+    },
+    {
+      "type": "action-cta",
+      "title": "Ready to Transform Your Marketing?",
+      "subtitle": "Join the Data-Driven Marketing Revolution",
+      "primaryAction": {
+        "text": "Start Free Trial",
+        "description": "14-day full access to all features",
+        "icon": "🚀"
+      },
+      "secondaryAction": {
+        "text": "Schedule Demo",
+        "description": "See the platform in action",
+        "icon": "📅"
+      },
+      "benefits": [
+        "✓ No credit card required",
+        "✓ Full platform access",
+        "✓ Expert onboarding support",
+        "✓ 24/7 technical assistance"
+      ]
+    }
+  ],
+
+  "branding": {
+    "primaryColor": "#4CAF50",
+    "secondaryColor": "#2196F3",
+    "accentColor": "#FF9800",
+    "fontFamily": "Montserrat",
+    "logo": "🚀"
+  },
+
+  "analytics": {
+    "totalRevenue": 2400000,
+    "totalConversions": 1760,
+    "averageOrderValue": 1363.64,
+    "customerLifetimeValue": 1247,
+    "roi": 312,
+    "conversionRate": 3.8,
+    "costPerAcquisition": 50.45,
+    "returnOnAdSpend": 4.2,
+
+    "channelPerformance": {
+      "google": {
+        "spend": 45000,
+        "conversions": 892,
+        "revenue": 1217000,
+        "roi": 2704
+      },
+      "facebook": {
+        "spend": 32000,
+        "conversions": 634,
+        "revenue": 864000,
+        "roi": 2700
+      },
+      "linkedin": {
+        "spend": 18000,
+        "conversions": 234,
+        "revenue": 319000,
+        "roi": 1772
+      }
+    },
+
+    "monthlyTrends": {
+      "revenue": [185000, 192000, 198000, 215000, 228000, 242000, 258000, 275000, 292000, 315000, 335000, 358000],
+      "conversions": [147, 153, 158, 172, 183, 194, 207, 221, 234, 253, 269, 288],
+      "spend": [35000, 36000, 37000, 38000, 39000, 40000, 41000, 42000, 43000, 44000, 45000, 46000]
+    }
+  }
+}

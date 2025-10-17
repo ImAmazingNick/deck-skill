@@ -1,0 +1,27 @@
+{{!-- Chart Dominant Slide Template --}}
+{{!-- Title --}}
+{{#if content.title}}
+  <text x="0.5" y="0.3" w="9" h="0.8" fontSize="28" bold="true" color="{{brand.primaryColor}}">
+    {{{content.title}}}
+  </text>
+{{/if}}
+
+{{!-- Main Chart - Full width --}}
+{{#if chartData}}
+  {{#if (eq chartType "bar")}}
+    <chart type="bar" x="0.5" y="1.2" w="9" h="4" data="{{chartData}}" colors="{{brand.chartColors}}"/>
+  {{else if (eq chartType "line")}}
+    <chart type="line" x="0.5" y="1.2" w="9" h="4" data="{{chartData}}" colors="{{brand.chartColors}}"/>
+  {{else if (eq chartType "radar")}}
+    <chart type="radar" x="0.5" y="1.2" w="9" h="4" data="{{chartData}}" colors="{{brand.chartColors}}"/>
+  {{else}}
+    <chart type="bar" x="0.5" y="1.2" w="9" h="4" data="{{chartData}}" colors="{{brand.chartColors}}"/>
+  {{/if}}
+{{/if}}
+
+{{!-- Chart insight --}}
+{{#if content.insight}}
+  <text x="0.5" y="5.5" w="9" h="0.4" fontSize="12" color="{{brand.textColor}}">
+    {{{content.insight}}}
+  </text>
+{{/if}}

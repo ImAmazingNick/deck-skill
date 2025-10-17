@@ -1,0 +1,81 @@
+{
+  "campaign": "Channel Comparison Analysis - Email vs Social",
+  "period": "2025-Q4",
+  "generated_at": "2025-10-18T16:30:00Z",
+  "summary": {
+    "total_channels": 2,
+    "total_impressions": 750000,
+    "total_clicks": 37500,
+    "total_conversions": 5625,
+    "total_spend": 27000,
+    "total_revenue": 225000,
+    "overall_roas": 8.33,
+    "best_performing_channel": "Email Marketing"
+  },
+  "channels": [
+    {
+      "name": "Email Marketing",
+      "platform": "Advanced ESP",
+      "category": "Direct",
+      "impressions": 250000,
+      "clicks": 12500,
+      "conversions": 1875,
+      "spend": 9000,
+      "revenue": 75000,
+      "ctr": 0.05,
+      "cvr": 0.15,
+      "cpc": 0.72,
+      "roas": 8.33,
+      "roi": 733,
+      "status": "excellent"
+    },
+    {
+      "name": "Social Media",
+      "platform": "Premium Networks",
+      "category": "Paid Social",
+      "impressions": 500000,
+      "clicks": 25000,
+      "conversions": 3750,
+      "spend": 18000,
+      "revenue": 150000,
+      "ctr": 0.05,
+      "cvr": 0.15,
+      "cpc": 0.72,
+      "roas": 8.33,
+      "roi": 733,
+      "status": "strong"
+    }
+  ],
+  "comparison_content": {
+    "title": "Email Marketing vs Social Media",
+    "left_channel": "Email Marketing",
+    "right_channel": "Social Media",
+    "left_metric": "ROAS",
+    "right_metric": "Reach",
+    "left_value": "8.33x",
+    "right_value": "500K impressions",
+    "comparison_title": "Channel Performance Comparison",
+    "winner_analysis": "Both channels demonstrate excellent performance with 8.33x ROAS, but serve different strategic purposes in the marketing mix.",
+    "recommendations": [
+      "Continue balanced investment across both channels",
+      "Use email for direct response campaigns",
+      "Leverage social for brand awareness and broader reach",
+      "Monitor cross-channel attribution for optimization opportunities"
+    ]
+  },
+  "branding": {
+    "primary_color": "#1a73e8",
+    "secondary_color": "#34a853",
+    "accent_color": "#ea4335",
+    "font_family": "Inter",
+    "company_name": "Marketing Analytics Corp",
+    "tagline": "Strategic Channel Optimization"
+  },
+  "insights": [
+    "Both email and social media deliver identical ROAS of 8.33x, indicating efficient performance",
+    "Social media provides 2x the reach of email marketing with same efficiency",
+    "Email excels in direct response and conversion attribution",
+    "Social media builds broader awareness and engagement",
+    "Optimal strategy combines both channels for comprehensive coverage"
+  ]
+}

@@ -1,0 +1,32 @@
+{{!-- Insights Split Slide Template --}}
+{{!-- Title --}}
+{{#if content.title}}
+  <text x="0.5" y="0.3" w="9" h="0.8" fontSize="28" bold="true" color="{{brand.primaryColor}}">
+    {{{content.title}}}
+  </text>
+{{/if}}
+
+{{!-- Left side: Text bullets --}}
+{{#if content.bullets}}
+  <text x="0.5" y="1.2" w="4.5" h="4" fontSize="16" color="{{brand.textColor}}" bullet="true">
+    {{{content.bullets}}}
+  </text>
+{{/if}}
+
+{{!-- Right side: Supporting chart --}}
+{{#if chartData}}
+  {{#if (eq chartType "pie")}}
+    <chart type="doughnut" x="5.5" y="1.2" w="4" h="3.5" data="{{chartData}}" colors="{{brand.chartColors}}"/>
+  {{else if (eq chartType "bar")}}
+    <chart type="bar" x="5.5" y="1.2" w="4" h="3.5" data="{{chartData}}" colors="{{brand.chartColors}}"/>
+  {{else}}
+    <chart type="doughnut" x="5.5" y="1.2" w="4" h="3.5" data="{{chartData}}" colors="{{brand.chartColors}}"/>
+  {{/if}}
+{{/if}}
+
+{{!-- Chart caption --}}
+{{#if content.chartCaption}}
+  <text x="5.5" y="4.8" w="4" h="0.4" fontSize="12" color="{{brand.secondaryColor}}">
+    {{{content.chartCaption}}}
+  </text>
+{{/if}}

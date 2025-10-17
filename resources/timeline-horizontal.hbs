@@ -1,0 +1,35 @@
+{{!-- Timeline Horizontal Slide Template --}}
+{{!-- Title --}}
+{{#if content.title}}
+  <text x="0.5" y="0.3" w="9" h="0.8" fontSize="28" bold="true" color="{{brand.primaryColor}}">
+    {{{content.title}}}
+  </text>
+{{/if}}
+
+{{!-- Timeline chart --}}
+{{#if chartData}}
+  <chart type="line" x="0.5" y="1.2" w="9" h="3" data="{{chartData}}" colors="{{brand.chartColors}}"/>
+{{/if}}
+
+{{!-- Timeline label --}}
+{{#if content.timeline}}
+  <text x="0.5" y="4.5" w="9" h="0.5" fontSize="14" color="{{brand.secondaryColor}}" align="center">
+    {{{content.timeline}}}
+  </text>
+{{/if}}
+
+{{!-- Key insight --}}
+{{#if content.insight}}
+  <text x="0.5" y="5.2" w="9" h="0.4" fontSize="12" color="{{brand.textColor}}">
+    {{{content.insight}}}
+  </text>
+{{/if}}
+
+{{!-- Optional milestone markers --}}
+{{#if content.milestones}}
+  {{#each content.milestones}}
+    <text x="{{x}}" y="{{y}}" w="1" h="0.3" fontSize="10" color="{{../brand.accentColor}}" bold="true">
+      {{{this}}}
+    </text>
+  {{/each}}
+{{/if}}

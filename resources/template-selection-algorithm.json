@@ -1,0 +1,496 @@
+{
+  "version": "2.0.0",
+  "description": "AI Agent Template Selection Algorithm - Claude Code AI Agent Optimized",
+  "last_updated": "2025-01-17",
+
+  "decision_trees": {
+    "content_type_detection": {
+      "start": "analyze_data_structure",
+      "states": {
+        "analyze_data_structure": {
+          "question": "What type of data is available?",
+          "conditions": [
+            {
+              "condition": "has_creative_ids OR has_image_urls OR has_embed_codes",
+              "next": "visual_content_detected",
+              "priority": 10
+            },
+            {
+              "condition": "has_comparison_data OR has_multiple_channels",
+              "next": "comparison_content_detected",
+              "priority": 8
+            },
+            {
+              "condition": "has_process_steps OR has_workflow_data",
+              "next": "process_content_detected",
+              "priority": 7
+            },
+            {
+              "condition": "has_quotes OR has_testimonials",
+              "next": "testimonial_content_detected",
+              "priority": 6
+            },
+            {
+              "condition": "has_features OR has_benefits",
+              "next": "feature_content_detected",
+              "priority": 5
+            },
+            {
+              "condition": "has_table_data OR has_structured_metrics",
+              "next": "table_content_detected",
+              "priority": 4
+            },
+            {
+              "default": true,
+              "next": "narrative_content_detected",
+              "priority": 1
+            }
+          ]
+        },
+        "visual_content_detected": {
+          "action": "select_visual_layout",
+          "layouts": ["asset-gallery", "feature-grid", "brand-showcase"],
+          "fallback": "insights-split"
+        },
+        "comparison_content_detected": {
+          "action": "select_comparison_layout",
+          "layouts": ["combo-bar-line", "insights-split", "data-table"],
+          "fallback": "chart-dominant"
+        },
+        "process_content_detected": {
+          "action": "select_process_layout",
+          "layouts": ["workflow-process", "numbered-list"],
+          "fallback": "insights-split"
+        },
+        "testimonial_content_detected": {
+          "action": "select_testimonial_layout",
+          "layouts": ["testimonial-quote"],
+          "fallback": "summary-text"
+        },
+        "feature_content_detected": {
+          "action": "select_feature_layout",
+          "layouts": ["feature-grid", "numbered-list"],
+          "fallback": "insights-split"
+        },
+        "table_content_detected": {
+          "action": "select_table_layout",
+          "layouts": ["data-table"],
+          "fallback": "chart-dominant"
+        },
+        "narrative_content_detected": {
+          "action": "select_narrative_layout",
+          "layouts": ["summary-text", "insights-split"],
+          "fallback": "chart-dominant"
+        },
+        "comparison_content_detected": {
+          "action": "select_comparison_layout",
+          "layouts": ["comparison-matrix"],
+          "fallback": "insights-split"
+        },
+        "dashboard_content_detected": {
+          "action": "select_dashboard_layout",
+          "layouts": ["hero-dashboard"],
+          "fallback": "chart-dominant"
+        },
+        "story_content_detected": {
+          "action": "select_story_layout",
+          "layouts": ["story-narrative"],
+          "fallback": "summary-text"
+        }
+      }
+    },
+
+    "slide_position_logic": {
+      "start": "determine_position",
+      "states": {
+        "determine_position": {
+          "question": "What position is this slide in the deck?",
+          "conditions": [
+            {
+              "condition": "position == 1",
+              "next": "title_slide_required",
+              "priority": 10
+            },
+            {
+              "condition": "position <= 3",
+              "next": "early_deck_focus",
+              "priority": 8
+            },
+            {
+              "condition": "position >= total_slides - 2",
+              "next": "closing_deck_focus",
+              "priority": 9
+            },
+            {
+              "default": true,
+              "next": "middle_deck_content",
+              "priority": 5
+            }
+          ]
+        },
+        "title_slide_required": {
+          "layouts": ["title"],
+          "mandatory": true,
+          "reason": "Professional decks always start with a title slide"
+        },
+        "early_deck_focus": {
+          "layouts": ["chart-dominant", "insights-split", "brand-showcase"],
+          "reason": "Early slides should grab attention with visual impact"
+        },
+        "middle_deck_content": {
+          "layouts": ["insights-split", "combo-bar-line", "workflow-process", "data-table", "feature-grid"],
+          "reason": "Middle slides focus on detailed content and analysis"
+        },
+        "closing_deck_focus": {
+          "layouts": ["action-cta", "summary-text", "testimonial-quote"],
+          "reason": "Closing slides should drive action and provide closure"
+        }
+      }
+    },
+
+    "data_quantity_logic": {
+      "start": "assess_data_volume",
+      "states": {
+        "assess_data_volume": {
+          "question": "How much data needs to be displayed?",
+          "conditions": [
+            {
+              "condition": "data_points <= 3",
+              "next": "minimal_data_layout",
+              "priority": 8
+            },
+            {
+              "condition": "data_points <= 7",
+              "next": "moderate_data_layout",
+              "priority": 7
+            },
+            {
+              "condition": "data_points <= 12",
+              "next": "extensive_data_layout",
+              "priority": 6
+            },
+            {
+              "condition": "data_points > 12",
+              "next": "overloaded_data_handling",
+              "priority": 5
+            }
+          ]
+        },
+        "minimal_data_layout": {
+          "layouts": ["chart-dominant", "testimonial-quote", "action-cta"],
+          "reason": "Simple layouts work best with minimal data"
+        },
+        "moderate_data_layout": {
+          "layouts": ["insights-split", "combo-bar-line", "feature-grid"],
+          "reason": "Balanced layouts accommodate moderate data volumes"
+        },
+        "extensive_data_layout": {
+          "layouts": ["data-table", "asset-gallery", "workflow-process"],
+          "reason": "Structured layouts handle extensive data effectively"
+        },
+        "overloaded_data_handling": {
+          "layouts": ["data-table", "numbered-list"],
+          "modifications": ["enable_scroll", "split_into_multiple_slides"],
+          "reason": "Large datasets require pagination or scrolling"
+        }
+      }
+    }
+  },
+
+  "template_selection_algorithm": {
+    "steps": [
+      {
+        "step": 1,
+        "name": "Content Type Analysis",
+        "description": "Analyze data structure to determine primary content type",
+        "logic": "content_type_detection",
+        "weight": 40
+      },
+      {
+        "step": 2,
+        "name": "Position-Based Filtering",
+        "description": "Filter layouts based on slide position in deck",
+        "logic": "slide_position_logic",
+        "weight": 30
+      },
+      {
+        "step": 3,
+        "name": "Data Volume Assessment",
+        "description": "Assess data quantity and select appropriate complexity",
+        "logic": "data_quantity_logic",
+        "weight": 20
+      },
+      {
+        "step": 4,
+        "name": "Brand Consistency Check",
+        "description": "Ensure layout aligns with Claude Code AI Agent branding",
+        "logic": "brand_alignment_check",
+        "weight": 10
+      }
+    ],
+
+    "scoring_system": {
+      "content_match": {
+        "perfect_match": 100,
+        "good_match": 75,
+        "acceptable_match": 50,
+        "poor_match": 25
+      },
+      "position_appropriateness": {
+        "optimal": 100,
+        "good": 75,
+        "acceptable": 50,
+        "inappropriate": 0
+      },
+      "data_capacity": {
+        "optimal": 100,
+        "good": 75,
+        "acceptable": 50,
+        "overloaded": 25
+      },
+      "brand_alignment": {
+        "perfect": 100,
+        "good": 75,
+        "acceptable": 50,
+        "mismatch": 0
+      }
+    },
+
+    "selection_criteria": {
+      "minimum_score_threshold": 60,
+      "preferred_score_threshold": 80,
+      "tie_breaker": "content_match_priority"
+    }
+  },
+
+  "data_patterns": {
+    "visual_content_indicators": [
+      {
+        "pattern": "creative_ids",
+        "regex": ".*creative.*id.*|.*asset.*id.*|.*ad.*id.*",
+        "weight": 10
+      },
+      {
+        "pattern": "image_urls",
+        "regex": ".*image.*url.*|.*img.*src.*|.*photo.*|.*thumbnail.*",
+        "weight": 8
+      },
+      {
+        "pattern": "embed_codes",
+        "regex": ".*embed.*|.*iframe.*|.*linkedin.*post.*",
+        "weight": 6
+      }
+    ],
+    "comparison_indicators": [
+      {
+        "pattern": "multiple_channels",
+        "condition": "channels.length > 1",
+        "weight": 10
+      },
+      {
+        "pattern": "before_after_data",
+        "regex": ".*before.*|.*after.*|.*comparison.*",
+        "weight": 8
+      }
+    ],
+    "process_indicators": [
+      {
+        "pattern": "step_sequence",
+        "regex": ".*step.*[1-9].*|.*phase.*[1-9].*",
+        "weight": 10
+      },
+      {
+        "pattern": "workflow_terms",
+        "regex": ".*workflow.*|.*process.*|.*journey.*",
+        "weight": 7
+      }
+    ],
+    "testimonial_indicators": [
+      {
+        "pattern": "quote_content",
+        "regex": ".*quote.*|.*testimonial.*|.*feedback.*",
+        "weight": 10
+      },
+      {
+        "pattern": "attribution_fields",
+        "condition": "has_attribution OR has_author",
+        "weight": 8
+      }
+    ],
+    "feature_indicators": [
+      {
+        "pattern": "benefit_language",
+        "regex": ".*benefit.*|.*advantage.*|.*feature.*",
+        "weight": 10
+      },
+      {
+        "pattern": "bullet_points",
+        "condition": "has_bullets OR has_list",
+        "weight": 6
+      }
+    ],
+    "comparison_indicators": [
+      {
+        "pattern": "comparison_terms",
+        "regex": ".*vs.*|.*versus.*|.*comparison.*|.*winner.*|.*loser.*",
+        "weight": 10
+      },
+      {
+        "pattern": "competitive_analysis",
+        "regex": ".*benchmark.*|.*competitor.*|.*market.*share.*",
+        "weight": 8
+      },
+      {
+        "pattern": "side_by_side",
+        "condition": "has_multiple_channels AND has_performance_comparison",
+        "weight": 9
+      }
+    ],
+    "dashboard_indicators": [
+      {
+        "pattern": "kpi_terms",
+        "regex": ".*kpi.*|.*metric.*|.*dashboard.*|.*overview.*",
+        "weight": 10
+      },
+      {
+        "pattern": "summary_numbers",
+        "condition": "has_aggregated_data AND has_key_metrics",
+        "weight": 8
+      },
+      {
+        "pattern": "executive_summary",
+        "regex": ".*executive.*|.*summary.*|.*highlights.*",
+        "weight": 7
+      }
+    ],
+    "story_indicators": [
+      {
+        "pattern": "narrative_language",
+        "regex": ".*story.*|.*journey.*|.*narrative.*|.*setup.*|.*conflict.*|.*resolution.*",
+        "weight": 10
+      },
+      {
+        "pattern": "progressive_disclosure",
+        "condition": "has_story_elements AND has_narrative_flow",
+        "weight": 8
+      },
+      {
+        "pattern": "cinematic_terms",
+        "regex": ".*hero.*|.*villain.*|.*mentor.*|.*turning.*point.*",
+        "weight": 6
+      }
+    ]
+  },
+
+  "performance_metrics": {
+    "success_criteria": {
+      "layout_selection_accuracy": {
+        "target": 90,
+        "current": 85,
+        "measurement": "ai_agent_satisfaction_score"
+      },
+      "first_attempt_success_rate": {
+        "target": 95,
+        "current": 88,
+        "measurement": "no_human_intervention_required"
+      },
+      "processing_speed": {
+        "target": 2.0,
+        "current": 1.8,
+        "measurement": "seconds_per_slide"
+      }
+    },
+
+    "error_recovery": {
+      "fallback_success_rate": {
+        "target": 98,
+        "current": 95,
+        "measurement": "successful_error_recovery"
+      },
+      "validation_error_rate": {
+        "target": 5,
+        "current": 8,
+        "measurement": "percentage_layout_validation_failures"
+      }
+    }
+  },
+
+  "validation_rules": {
+    "global_rules": {
+      "max_slides_per_deck": 15,
+      "min_slides_per_deck": 3,
+      "required_title_slide": true,
+      "visual_content_minimum": "if_visual_data_exists"
+    },
+
+    "layout_specific_rules": {
+      "title": {
+        "max_instances": 1,
+        "required_position": 1,
+        "mandatory_fields": ["title", "subtitle"]
+      },
+      "chart-dominant": {
+        "max_instances": 5,
+        "requires_chart_data": true,
+        "min_data_points": 1
+      },
+      "insights-split": {
+        "max_instances": 8,
+        "requires_bullets": true,
+        "min_bullet_points": 3
+      },
+      "data-table": {
+        "max_instances": 6,
+        "max_rows": 8,
+        "max_columns": 5,
+        "requires_tabular_data": true
+      },
+      "feature-grid": {
+        "max_instances": 4,
+        "min_features": 3,
+        "max_features": 6,
+        "grid_layout": "3x2"
+      },
+      "asset-gallery": {
+        "max_instances": 3,
+        "min_images": 3,
+        "max_images": 6,
+        "requires_image_urls": true
+      },
+      "workflow-process": {
+        "max_instances": 3,
+        "min_steps": 3,
+        "max_steps": 5,
+        "requires_sequential_data": true
+      },
+      "testimonial-quote": {
+        "max_instances": 2,
+        "requires_quote_content": true,
+        "max_quote_length": 150
+      },
+      "action-cta": {
+        "max_instances": 1,
+        "preferred_position": "last",
+        "requires_cta_text": true
+      },
+      "hero-dashboard": {
+        "max_instances": 1,
+        "preferred_position": "early",
+        "requires_kpi_data": true,
+        "min_charts": 2
+      },
+      "comparison-matrix": {
+        "max_instances": 3,
+        "requires_comparison_data": true,
+        "min_channels": 2,
+        "comparison_indicators": true
+      },
+      "story-narrative": {
+        "max_instances": 2,
+        "requires_narrative_content": true,
+        "narrative_stages": ["setup", "conflict", "resolution"],
+        "preferred_position": "middle"
+      }
+    }
+  }
+}

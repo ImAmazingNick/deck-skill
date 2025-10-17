@@ -1,0 +1,21 @@
+{{!-- Summary Text Slide Template --}}
+{{!-- Title --}}
+{{#if content.title}}
+  <text x="0.5" y="0.3" w="9" h="0.8" fontSize="28" bold="true" color="{{brand.primaryColor}}">
+    {{{content.title}}}
+  </text>
+{{/if}}
+
+{{!-- Main body text --}}
+{{#if content.body}}
+  <text x="1" y="1.5" w="8" h="4" fontSize="18" color="{{brand.textColor}}" lineSpacing="1.2">
+    {{{content.body}}}
+  </text>
+{{/if}}
+
+{{!-- Optional call to action --}}
+{{#if content.cta}}
+  <text x="1" y="5.5" w="8" h="0.4" fontSize="16" color="{{brand.primaryColor}}" bold="true" align="center">
+    {{{content.cta}}}
+  </text>
+{{/if}}

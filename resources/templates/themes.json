@@ -1,0 +1,269 @@
+{
+  "themes": {
+    "bold-minimalist": {
+      "name": "Bold Minimalist",
+      "description": "2025 trend: Oversized typography with clean lines and subtle depth",
+      "palette": {
+        "primary": "#1A1A1A",
+        "secondary": "#FFFFFF",
+        "accent": "#FFD700",
+        "text": "#1A1A1A",
+        "muted": "#6B7280",
+        "success": "#10B981",
+        "warning": "#F59E0B",
+        "error": "#EF4444"
+      },
+      "fonts": {
+        "header": "Montserrat Bold",
+        "subheader": "Montserrat Medium",
+        "body": "Open Sans",
+        "caption": "Open Sans Light"
+      },
+      "typography": {
+        "scale": "major_third",
+        "baseSize": 16,
+        "headerSize": 48,
+        "subheaderSize": 32,
+        "bodySize": 18,
+        "captionSize": 14,
+        "lineHeight": 1.2,
+        "letterSpacing": 0.02,
+        "hierarchy": {
+          "display": { "size": 48, "weight": "bold", "lineHeight": 1.1, "letterSpacing": -0.02 },
+          "heading1": { "size": 36, "weight": "bold", "lineHeight": 1.2, "letterSpacing": -0.01 },
+          "heading2": { "size": 28, "weight": "semibold", "lineHeight": 1.3, "letterSpacing": 0.0 },
+          "heading3": { "size": 24, "weight": "medium", "lineHeight": 1.4, "letterSpacing": 0.01 },
+          "body_large": { "size": 20, "weight": "regular", "lineHeight": 1.5, "letterSpacing": 0.01 },
+          "body": { "size": 18, "weight": "regular", "lineHeight": 1.6, "letterSpacing": 0.0 },
+          "body_small": { "size": 16, "weight": "regular", "lineHeight": 1.4, "letterSpacing": 0.01 },
+          "caption": { "size": 14, "weight": "light", "lineHeight": 1.3, "letterSpacing": 0.02 }
+        }
+      },
+      "background": {
+        "type": "gradient",
+        "stops": [
+          { "color": "#FFFFFF", "position": 0 },
+          { "color": "#F8FAFC", "position": 100 }
+        ],
+        "angle": 90
+      },
+      "effects": {
+        "shadows": true,
+        "metallicAccents": false,
+        "textures": true,
+        "textureOpacity": 0.05
+      },
+      "transitions": {
+        "type": "fade",
+        "duration": 300
+      },
+      "chartStyling": {
+        "colors": ["#1A1A1A", "#FFD700", "#10B981", "#F59E0B", "#EF4444", "#8B5CF6"],
+        "shadowOpacity": 0.2,
+        "gridLineColor": "#E5E7EB",
+        "dataLabelColor": "#FFFFFF"
+      }
+    },
+    "metallic": {
+      "name": "Metallic Executive",
+      "description": "Gold/silver accents with sophisticated gradients for boardroom presentations",
+      "palette": {
+        "primary": "#1A1A1A",
+        "secondary": "#C0C0C0",
+        "accent": "#FFD700",
+        "text": "#1A1A1A",
+        "muted": "#6B7280",
+        "success": "#D4AF37",
+        "warning": "#CD7F32",
+        "error": "#B87333"
+      },
+      "fonts": {
+        "header": "Playfair Display Bold",
+        "subheader": "Playfair Display",
+        "body": "Source Sans Pro",
+        "caption": "Source Sans Pro Light"
+      },
+      "typography": {
+        "scale": "golden_ratio",
+        "baseSize": 16,
+        "headerSize": 44,
+        "subheaderSize": 28,
+        "bodySize": 16,
+        "captionSize": 12,
+        "lineHeight": 1.4,
+        "letterSpacing": 0.01,
+        "hierarchy": {
+          "display": { "size": 44, "weight": "bold", "lineHeight": 1.1, "letterSpacing": -0.02 },
+          "heading1": { "size": 32, "weight": "bold", "lineHeight": 1.2, "letterSpacing": -0.01 },
+          "heading2": { "size": 24, "weight": "semibold", "lineHeight": 1.3, "letterSpacing": 0.0 },
+          "heading3": { "size": 20, "weight": "medium", "lineHeight": 1.4, "letterSpacing": 0.01 },
+          "body_large": { "size": 18, "weight": "regular", "lineHeight": 1.5, "letterSpacing": 0.01 },
+          "body": { "size": 16, "weight": "regular", "lineHeight": 1.6, "letterSpacing": 0.0 },
+          "body_small": { "size": 14, "weight": "regular", "lineHeight": 1.4, "letterSpacing": 0.01 },
+          "caption": { "size": 12, "weight": "light", "lineHeight": 1.3, "letterSpacing": 0.02 }
+        }
+      },
+      "background": {
+        "type": "gradient",
+        "stops": [
+          { "color": "#F8F9FA", "position": 0 },
+          { "color": "#E9ECEF", "position": 50 },
+          { "color": "#DEE2E6", "position": 100 }
+        ],
+        "angle": 135
+      },
+      "effects": {
+        "shadows": true,
+        "metallicAccents": true,
+        "metallicColor": "#FFD700",
+        "textures": true,
+        "textureOpacity": 0.08
+      },
+      "transitions": {
+        "type": "morph",
+        "duration": 500
+      },
+      "chartStyling": {
+        "colors": ["#FFD700", "#C0C0C0", "#B87333", "#CD7F32", "#D4AF37", "#8B5CF6"],
+        "shadowOpacity": 0.4,
+        "gridLineColor": "#D4D4D4",
+        "dataLabelColor": "#1A1A1A"
+      }
+    },
+    "vibrant-retro": {
+      "name": "Vibrant Retro",
+      "description": "Neon edges and 80s-inspired colors for engaging, memorable presentations",
+      "palette": {
+        "primary": "#FF0080",
+        "secondary": "#00FFFF",
+        "accent": "#FFFF00",
+        "text": "#000000",
+        "muted": "#666666",
+        "success": "#00FF00",
+        "warning": "#FFA500",
+        "error": "#FF0000"
+      },
+      "fonts": {
+        "header": "Futura Bold",
+        "subheader": "Futura Medium",
+        "body": "Helvetica",
+        "caption": "Helvetica Light"
+      },
+      "typography": {
+        "scale": "perfect_fourth",
+        "baseSize": 16,
+        "headerSize": 42,
+        "subheaderSize": 30,
+        "bodySize": 20,
+        "captionSize": 16,
+        "lineHeight": 1.3,
+        "letterSpacing": 0.03,
+        "hierarchy": {
+          "display": { "size": 42, "weight": "bold", "lineHeight": 1.1, "letterSpacing": -0.02 },
+          "heading1": { "size": 30, "weight": "bold", "lineHeight": 1.2, "letterSpacing": -0.01 },
+          "heading2": { "size": 24, "weight": "semibold", "lineHeight": 1.3, "letterSpacing": 0.0 },
+          "heading3": { "size": 20, "weight": "medium", "lineHeight": 1.4, "letterSpacing": 0.01 },
+          "body_large": { "size": 20, "weight": "regular", "lineHeight": 1.5, "letterSpacing": 0.01 },
+          "body": { "size": 18, "weight": "regular", "lineHeight": 1.6, "letterSpacing": 0.0 },
+          "body_small": { "size": 16, "weight": "regular", "lineHeight": 1.4, "letterSpacing": 0.01 },
+          "caption": { "size": 16, "weight": "light", "lineHeight": 1.3, "letterSpacing": 0.02 }
+        }
+      },
+      "background": {
+        "type": "solid",
+        "color": "#0F0F0F"
+      },
+      "effects": {
+        "shadows": true,
+        "glowEffects": true,
+        "glowColor": "#FF0080",
+        "textures": false,
+        "neonEdges": true
+      },
+      "transitions": {
+        "type": "wipe",
+        "duration": 400
+      },
+      "chartStyling": {
+        "colors": ["#FF0080", "#00FFFF", "#FFFF00", "#00FF00", "#FFA500", "#FF0000"],
+        "shadowOpacity": 0.6,
+        "gridLineColor": "#333333",
+        "dataLabelColor": "#FFFFFF"
+      }
+    },
+    "executive": {
+      "name": "Executive Professional",
+      "description": "Clean, authoritative design with subtle gradients and professional typography",
+      "palette": {
+        "primary": "#1E3A8A",
+        "secondary": "#1E40AF",
+        "accent": "#3B82F6",
+        "text": "#1F2937",
+        "muted": "#6B7280",
+        "success": "#059669",
+        "warning": "#D97706",
+        "error": "#DC2626"
+      },
+      "fonts": {
+        "header": "Georgia Bold",
+        "subheader": "Georgia",
+        "body": "Times New Roman",
+        "caption": "Times New Roman"
+      },
+      "typography": {
+        "headerSize": 40,
+        "subheaderSize": 26,
+        "bodySize": 14,
+        "captionSize": 11,
+        "lineHeight": 1.5,
+        "letterSpacing": 0
+      },
+      "background": {
+        "type": "gradient",
+        "stops": [
+          { "color": "#FFFFFF", "position": 0 },
+          { "color": "#F9FAFB", "position": 100 }
+        ],
+        "angle": 180
+      },
+      "effects": {
+        "shadows": true,
+        "subtleGradients": true,
+        "textures": false,
+        "borders": true,
+        "borderColor": "#E5E7EB"
+      },
+      "transitions": {
+        "type": "push",
+        "duration": 350
+      },
+      "chartStyling": {
+        "colors": ["#1E3A8A", "#3B82F6", "#059669", "#D97706", "#DC2626", "#8B5CF6"],
+        "shadowOpacity": 0.1,
+        "gridLineColor": "#D1D5DB",
+        "dataLabelColor": "#FFFFFF"
+      }
+    }
+  },
+  "defaults": {
+    "theme": "bold-minimalist",
+    "typography": "standard",
+    "effects": {
+      "microAnimations": true,
+      "highRes": true,
+      "accessibility": true
+    }
+  },
+  "overrides": {
+    "highContrast": {
+      "text": "#000000",
+      "background": "#FFFFFF",
+      "accent": "#FF0000"
+    },
+    "darkMode": {
+      "text": "#FFFFFF",
+      "background": "#1A1A1A",
+      "muted": "#9CA3AF"
+    }
+  }
+}

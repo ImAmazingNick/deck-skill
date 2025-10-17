@@ -1,0 +1,97 @@
+{
+  "campaign": "Typography Enhancement Showcase",
+  "period": "Q4 2025",
+  "generated_at": "2025-10-18T15:30:00Z",
+  "summary": {
+    "total_channels": 3,
+    "total_impressions": 750000,
+    "total_clicks": 37500,
+    "total_conversions": 5625,
+    "total_spend": 22500,
+    "total_revenue": 225000,
+    "overall_roas": 10.0,
+    "best_performing_channel": "Email Marketing"
+  },
+  "channels": [
+    {
+      "name": "Email Marketing",
+      "platform": "Advanced ESP",
+      "category": "Direct",
+      "impressions": 250000,
+      "clicks": 12500,
+      "conversions": 1875,
+      "spend": 7500,
+      "revenue": 75000,
+      "ctr": 0.05,
+      "cvr": 0.15,
+      "cpc": 0.60,
+      "roas": 10.0,
+      "roi": 900,
+      "status": "excellent"
+    },
+    {
+      "name": "Social Media",
+      "platform": "Premium Networks",
+      "category": "Paid Social",
+      "impressions": 300000,
+      "clicks": 15000,
+      "conversions": 2250,
+      "spend": 9000,
+      "revenue": 90000,
+      "ctr": 0.05,
+      "cvr": 0.15,
+      "cpc": 0.60,
+      "roas": 10.0,
+      "roi": 900,
+      "status": "excellent"
+    },
+    {
+      "name": "Content Marketing",
+      "platform": "SEO Optimized",
+      "category": "Organic",
+      "impressions": 200000,
+      "clicks": 10000,
+      "conversions": 1500,
+      "spend": 6000,
+      "revenue": 60000,
+      "ctr": 0.05,
+      "cvr": 0.15,
+      "cpc": 0.60,
+      "roas": 10.0,
+      "roi": 900,
+      "status": "excellent"
+    }
+  ],
+  "typography_showcase": {
+    "display_text": "Typography Enhancement Showcase",
+    "heading1_text": "Professional Typography Scale",
+    "heading2_text": "Context-Aware Scaling",
+    "heading3_text": "Theme Integration",
+    "body_content": "This deck showcases the advanced typography system with modular scales, context-aware sizing, and professional font hierarchies. The typography automatically adapts based on slide type, content density, and theme preferences.",
+    "caption_text": "Generated with enhanced typography system v2.0",
+    "bullet_points": [
+      "Modular scale ratios (Golden Ratio, Major Third, Perfect Fourth)",
+      "8-level typography hierarchy with mathematical precision",
+      "Context-aware scaling for different slide types",
+      "Responsive sizing for various output formats",
+      "Accessibility compliance with WCAG standards",
+      "Theme-specific font stacks and color schemes",
+      "Professional spacing and line height optimization"
+    ]
+  },
+  "branding": {
+    "primary_color": "#1a73e8",
+    "secondary_color": "#34a853",
+    "accent_color": "#ea4335",
+    "font_family": "Montserrat",
+    "company_name": "Typography Enhanced Marketing",
+    "tagline": "Professional Presentation Design"
+  },
+  "insights": [
+    "Typography system demonstrates perfect mathematical proportions using modular scales",
+    "Context-aware scaling ensures optimal readability across different slide types",
+    "Professional font hierarchies create clear visual information architecture",
+    "Theme integration provides consistent branding and visual identity",
+    "Accessibility features ensure compliance with WCAG contrast and sizing requirements"
+  ]
+}
